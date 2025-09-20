@@ -1,0 +1,11 @@
+services:
+    # Elsa Studio and Server from a single image.
+    elsa-server-and-studio:
+        image: elsaworkflows/elsa-server-and-studio-v3-5-0:latest
+        pull_policy: always
+        environment:
+            ASPNETCORE_ENVIRONMENT: Development
+            HTTP_PORTS: 8080
+            HTTP__BASEURL: http://localhost:14000
+        ports:
+            - '14000:8080'

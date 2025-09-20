@@ -1,0 +1,4867 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ElsaServer/1.0.0": {
+        "dependencies": {
+          "Elsa": "3.5.0",
+          "Elsa.CSharp": "3.5.0",
+          "Elsa.EntityFrameworkCore": "3.5.0",
+          "Elsa.EntityFrameworkCore.Sqlite": "3.5.0",
+          "Elsa.Http": "3.5.0",
+          "Elsa.Identity": "3.5.0",
+          "Elsa.JavaScript": "3.5.0",
+          "Elsa.Liquid": "3.5.0",
+          "Elsa.Scheduling": "3.5.0",
+          "Elsa.Webhooks": "3.5.0",
+          "Elsa.Workflows.Api": "3.5.0",
+          "Elsa.Workflows.Runtime": "3.5.0",
+          "ElsaStudio": "1.0.0",
+          "Microsoft.AspNetCore.Components.WebAssembly.Server": "7.0.0"
+        },
+        "runtime": {
+          "ElsaServer.dll": {}
+        }
+      },
+      "Acornima/1.1.1": {
+        "runtime": {
+          "lib/net8.0/Acornima.dll": {
+            "assemblyVersion": "1.1.1.0",
+            "fileVersion": "1.1.1.0"
+          }
+        }
+      },
+      "Antlr4.Runtime.Standard/4.13.1": {
+        "runtime": {
+          "lib/netstandard2.0/Antlr4.Runtime.Standard.dll": {
+            "assemblyVersion": "4.13.1.0",
+            "fileVersion": "4.13.1.0"
+          }
+        }
+      },
+      "AspNetCore.Authentication.ApiKey/9.0.0": {
+        "runtime": {
+          "lib/net8.0/AspNetCore.Authentication.ApiKey.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.0.0"
+          }
+        }
+      },
+      "Blazored.FluentValidation/2.2.0": {
+        "dependencies": {
+          "FluentValidation": "12.0.0",
+          "Microsoft.AspNetCore.Components.Web": "8.0.18"
+        },
+        "runtime": {
+          "lib/net8.0/Blazored.FluentValidation.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Blazored.LocalStorage/4.5.0": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Components.Web": "8.0.18"
+        },
+        "runtime": {
+          "lib/net8.0/Blazored.LocalStorage.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "BlazorMonaco/3.3.0": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Components": "8.0.18",
+          "Microsoft.AspNetCore.Components.Web": "8.0.18"
+        },
+        "runtime": {
+          "lib/net8.0/BlazorMonaco.dll": {
+            "assemblyVersion": "3.3.0.0",
+            "fileVersion": "3.3.0.0"
+          }
+        }
+      },
+      "BuildBundlerMinifier/3.2.449": {},
+      "CodeBeam.MudBlazor.Extensions/8.2.4": {
+        "dependencies": {
+          "BuildBundlerMinifier": "3.2.449",
+          "CsvHelper": "33.0.1",
+          "Microsoft.AspNetCore.Components": "8.0.18",
+          "Microsoft.AspNetCore.Components.Web": "8.0.18",
+          "MudBlazor": "8.11.0",
+          "ZXing.Net": "0.16.9"
+        },
+        "runtime": {
+          "lib/net8.0/CodeBeam.MudBlazor.Extensions.dll": {
+            "assemblyVersion": "8.2.4.0",
+            "fileVersion": "8.2.4.0"
+          }
+        }
+      },
+      "Cronos/0.11.0": {
+        "runtime": {
+          "lib/net6.0/Cronos.dll": {
+            "assemblyVersion": "0.0.0.0",
+            "fileVersion": "0.11.0.1581"
+          }
+        }
+      },
+      "CsvHelper/33.0.1": {
+        "runtime": {
+          "lib/net8.0/CsvHelper.dll": {
+            "assemblyVersion": "33.0.0.0",
+            "fileVersion": "33.0.1.24"
+          }
+        }
+      },
+      "DistributedLock.Core/1.0.8": {
+        "runtime": {
+          "lib/net8.0/DistributedLock.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "DistributedLock.FileSystem/1.0.3": {
+        "dependencies": {
+          "DistributedLock.Core": "1.0.8"
+        },
+        "runtime": {
+          "lib/netstandard2.1/DistributedLock.FileSystem.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "Elsa/3.5.0": {
+        "dependencies": {
+          "Antlr4.Runtime.Standard": "4.13.1",
+          "Cronos": "0.11.0",
+          "DistributedLock.Core": "1.0.8",
+          "DistributedLock.FileSystem": "1.0.3",
+          "Elsa.Api.Common": "3.5.0",
+          "Elsa.Workflows.Core": "3.5.0",
+          "Elsa.Workflows.Management": "3.5.0",
+          "Elsa.Workflows.Runtime": "3.5.0",
+          "FastEndpoints": "6.1.0",
+          "FastEndpoints.Security": "6.1.0",
+          "FastEndpoints.Swagger": "6.1.0",
+          "Humanizer.Core": "2.14.1",
+          "IronCompress": "1.6.3",
+          "LinqKit.Core": "1.2.8",
+          "Microsoft.Extensions.Caching.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Caching.Memory": "9.0.7",
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Json": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.DependencyModel": "9.0.7",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "Newtonsoft.Json": "13.0.3",
+          "Open.Linq.AsyncExtensions": "1.2.0",
+          "Scrutor": "6.1.0",
+          "ShortGuid": "2.0.1",
+          "System.Linq.Async": "6.0.1",
+          "System.Linq.Dynamic.Core": "1.6.5",
+          "System.Text.Json": "9.0.7",
+          "ThrottleDebounce": "2.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Alterations/3.5.0": {
+        "dependencies": {
+          "Antlr4.Runtime.Standard": "4.13.1",
+          "Cronos": "0.11.0",
+          "DistributedLock.Core": "1.0.8",
+          "DistributedLock.FileSystem": "1.0.3",
+          "Elsa.Alterations.Core": "3.5.0",
+          "Elsa.Api.Common": "3.5.0",
+          "FastEndpoints": "6.1.0",
+          "FastEndpoints.Security": "6.1.0",
+          "FastEndpoints.Swagger": "6.1.0",
+          "Humanizer.Core": "2.14.1",
+          "IronCompress": "1.6.3",
+          "LinqKit.Core": "1.2.8",
+          "Microsoft.Extensions.Caching.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Caching.Memory": "9.0.7",
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Json": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.DependencyModel": "9.0.7",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "Newtonsoft.Json": "13.0.3",
+          "Open.Linq.AsyncExtensions": "1.2.0",
+          "Scrutor": "6.1.0",
+          "ShortGuid": "2.0.1",
+          "System.Linq.Async": "6.0.1",
+          "System.Linq.Dynamic.Core": "1.6.5",
+          "System.Text.Json": "9.0.7",
+          "ThrottleDebounce": "2.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Alterations.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Alterations.Core/3.5.0": {
+        "dependencies": {
+          "Antlr4.Runtime.Standard": "4.13.1",
+          "Cronos": "0.11.0",
+          "DistributedLock.Core": "1.0.8",
+          "DistributedLock.FileSystem": "1.0.3",
+          "Elsa.Workflows.Core": "3.5.0",
+          "Elsa.Workflows.Management": "3.5.0",
+          "Elsa.Workflows.Runtime": "3.5.0",
+          "FastEndpoints": "6.1.0",
+          "FastEndpoints.Security": "6.1.0",
+          "FastEndpoints.Swagger": "6.1.0",
+          "Humanizer.Core": "2.14.1",
+          "IronCompress": "1.6.3",
+          "LinqKit.Core": "1.2.8",
+          "Microsoft.Extensions.Caching.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Caching.Memory": "9.0.7",
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Json": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.DependencyModel": "9.0.7",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "Newtonsoft.Json": "13.0.3",
+          "Open.Linq.AsyncExtensions": "1.2.0",
+          "Scrutor": "6.1.0",
+          "ShortGuid": "2.0.1",
+          "System.Linq.Async": "6.0.1",
+          "System.Linq.Dynamic.Core": "1.6.5",
+          "System.Text.Json": "9.0.7",
+          "ThrottleDebounce": "2.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Alterations.Core.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Api.Client/3.5.0": {
+        "dependencies": {
+          "Humanizer.Core": "2.14.1",
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.Http": "9.0.7",
+          "Microsoft.Extensions.Http.Polly": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "Polly": "8.6.0",
+          "Polly.Extensions.Http": "3.0.0",
+          "Refit": "8.0.0",
+          "Refit.HttpClientFactory": "8.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Api.Client.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Api.Common/3.5.0": {
+        "dependencies": {
+          "Cronos": "0.11.0",
+          "DistributedLock.Core": "1.0.8",
+          "Elsa.Features": "3.5.0",
+          "Elsa.Workflows.Core": "3.5.0",
+          "FastEndpoints": "6.1.0",
+          "FastEndpoints.Security": "6.1.0",
+          "FastEndpoints.Swagger": "6.1.0",
+          "Humanizer.Core": "2.14.1",
+          "IronCompress": "1.6.3",
+          "LinqKit.Core": "1.2.8",
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Json": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "Newtonsoft.Json": "13.0.3",
+          "ShortGuid": "2.0.1",
+          "System.Linq.Async": "6.0.1",
+          "System.Text.Json": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Api.Common.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Caching/3.5.0": {
+        "dependencies": {
+          "Elsa.Features": "3.5.0",
+          "Microsoft.Extensions.Caching.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Caching.Memory": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.DependencyModel": "9.0.7",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Scrutor": "6.1.0",
+          "System.Text.Json": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Caching.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Common/3.5.0": {
+        "dependencies": {
+          "Cronos": "0.11.0",
+          "DistributedLock.Core": "1.0.8",
+          "Elsa.Features": "3.5.0",
+          "Elsa.Mediator": "3.5.0",
+          "IronCompress": "1.6.3",
+          "LinqKit.Core": "1.2.8",
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Json": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "System.Text.Json": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Common.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.CSharp/3.5.0": {
+        "dependencies": {
+          "Antlr4.Runtime.Standard": "4.13.1",
+          "Cronos": "0.11.0",
+          "DistributedLock.Core": "1.0.8",
+          "Elsa.Expressions": "3.5.0",
+          "Elsa.Workflows.Core": "3.5.0",
+          "Elsa.Workflows.Management": "3.5.0",
+          "FastEndpoints": "6.1.0",
+          "FastEndpoints.Security": "6.1.0",
+          "FastEndpoints.Swagger": "6.1.0",
+          "Humanizer.Core": "2.14.1",
+          "IronCompress": "1.6.3",
+          "LinqKit.Core": "1.2.8",
+          "Microsoft.CodeAnalysis.CSharp.Scripting": "4.14.0",
+          "Microsoft.Extensions.Caching.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Caching.Memory": "9.0.7",
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Json": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.DependencyModel": "9.0.7",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "Newtonsoft.Json": "13.0.3",
+          "Scrutor": "6.1.0",
+          "ShortGuid": "2.0.1",
+          "System.Linq.Async": "6.0.1",
+          "System.Linq.Dynamic.Core": "1.6.5",
+          "System.Text.Json": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.CSharp.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Dsl/3.5.0": {
+        "dependencies": {
+          "Antlr4.Runtime.Standard": "4.13.1",
+          "Cronos": "0.11.0",
+          "DistributedLock.Core": "1.0.8",
+          "Elsa.Workflows.Core": "3.5.0",
+          "Humanizer.Core": "2.14.1",
+          "IronCompress": "1.6.3",
+          "LinqKit.Core": "1.2.8",
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Json": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "Newtonsoft.Json": "13.0.3",
+          "ShortGuid": "2.0.1",
+          "System.Linq.Async": "6.0.1",
+          "System.Text.Json": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Dsl.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.EntityFrameworkCore/3.5.0": {
+        "dependencies": {
+          "Antlr4.Runtime.Standard": "4.13.1",
+          "AspNetCore.Authentication.ApiKey": "9.0.0",
+          "Cronos": "0.11.0",
+          "DistributedLock.Core": "1.0.8",
+          "DistributedLock.FileSystem": "1.0.3",
+          "Elsa.Alterations": "3.5.0",
+          "Elsa.Alterations.Core": "3.5.0",
+          "Elsa.EntityFrameworkCore.Common": "3.5.0",
+          "Elsa.Identity": "3.5.0",
+          "Elsa.Labels": "3.5.0",
+          "Elsa.Workflows.Management": "3.5.0",
+          "Elsa.Workflows.Runtime": "3.5.0",
+          "FastEndpoints": "6.1.0",
+          "FastEndpoints.Security": "6.1.0",
+          "FastEndpoints.Swagger": "6.1.0",
+          "Humanizer.Core": "2.14.1",
+          "IronCompress": "1.6.3",
+          "LinqKit.Core": "1.2.8",
+          "Microsoft.EntityFrameworkCore": "9.0.7",
+          "Microsoft.EntityFrameworkCore.Relational": "9.0.7",
+          "Microsoft.Extensions.Caching.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Caching.Memory": "9.0.7",
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Json": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.DependencyModel": "9.0.7",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "Newtonsoft.Json": "13.0.3",
+          "Open.Linq.AsyncExtensions": "1.2.0",
+          "Scrutor": "6.1.0",
+          "ShortGuid": "2.0.1",
+          "System.CommandLine": "2.0.0-beta4.22272.1",
+          "System.Linq.Async": "6.0.1",
+          "System.Linq.Dynamic.Core": "1.6.5",
+          "System.Text.Json": "9.0.7",
+          "ThrottleDebounce": "2.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.EntityFrameworkCore.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.EntityFrameworkCore.Common/3.5.0": {
+        "dependencies": {
+          "Cronos": "0.11.0",
+          "DistributedLock.Core": "1.0.8",
+          "Elsa.Common": "3.5.0",
+          "Elsa.Tenants": "3.5.0",
+          "FastEndpoints": "6.1.0",
+          "FastEndpoints.Security": "6.1.0",
+          "FastEndpoints.Swagger": "6.1.0",
+          "Humanizer.Core": "2.14.1",
+          "IronCompress": "1.6.3",
+          "LinqKit.Core": "1.2.8",
+          "Microsoft.EntityFrameworkCore": "9.0.7",
+          "Microsoft.EntityFrameworkCore.Relational": "9.0.7",
+          "Microsoft.Extensions.Caching.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Caching.Memory": "9.0.7",
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Json": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.DependencyModel": "9.0.7",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "Newtonsoft.Json": "13.0.3",
+          "Open.Linq.AsyncExtensions": "1.2.0",
+          "Scrutor": "6.1.0",
+          "ShortGuid": "2.0.1",
+          "System.CommandLine": "2.0.0-beta4.22272.1",
+          "System.Linq.Async": "6.0.1",
+          "System.Text.Json": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.EntityFrameworkCore.Common.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.EntityFrameworkCore.Sqlite/3.5.0": {
+        "dependencies": {
+          "Antlr4.Runtime.Standard": "4.13.1",
+          "AspNetCore.Authentication.ApiKey": "9.0.0",
+          "Cronos": "0.11.0",
+          "DistributedLock.Core": "1.0.8",
+          "DistributedLock.FileSystem": "1.0.3",
+          "Elsa.EntityFrameworkCore": "3.5.0",
+          "FastEndpoints": "6.1.0",
+          "FastEndpoints.Security": "6.1.0",
+          "FastEndpoints.Swagger": "6.1.0",
+          "Humanizer.Core": "2.14.1",
+          "IronCompress": "1.6.3",
+          "LinqKit.Core": "1.2.8",
+          "Microsoft.Data.Sqlite": "9.0.7",
+          "Microsoft.Data.Sqlite.Core": "9.0.7",
+          "Microsoft.EntityFrameworkCore": "9.0.7",
+          "Microsoft.EntityFrameworkCore.Relational": "9.0.7",
+          "Microsoft.EntityFrameworkCore.Sqlite": "9.0.7",
+          "Microsoft.Extensions.Caching.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Caching.Memory": "9.0.7",
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Json": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.DependencyModel": "9.0.7",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "Newtonsoft.Json": "13.0.3",
+          "Open.Linq.AsyncExtensions": "1.2.0",
+          "Scrutor": "6.1.0",
+          "ShortGuid": "2.0.1",
+          "System.CommandLine": "2.0.0-beta4.22272.1",
+          "System.Linq.Async": "6.0.1",
+          "System.Linq.Dynamic.Core": "1.6.5",
+          "System.Text.Json": "9.0.7",
+          "ThrottleDebounce": "2.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.EntityFrameworkCore.Sqlite.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Expressions/3.5.0": {
+        "dependencies": {
+          "Cronos": "0.11.0",
+          "DistributedLock.Core": "1.0.8",
+          "Elsa.Common": "3.5.0",
+          "Elsa.Features": "3.5.0",
+          "IronCompress": "1.6.3",
+          "LinqKit.Core": "1.2.8",
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Json": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "System.Text.Json": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Expressions.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Features/3.5.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Features.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Http/3.5.0": {
+        "dependencies": {
+          "Antlr4.Runtime.Standard": "4.13.1",
+          "Cronos": "0.11.0",
+          "DistributedLock.Core": "1.0.8",
+          "DistributedLock.FileSystem": "1.0.3",
+          "Elsa.JavaScript": "3.5.0",
+          "Elsa.Liquid": "3.5.0",
+          "Elsa.Resilience": "3.5.0",
+          "Elsa.Resilience.Core": "3.5.0",
+          "Elsa.SasTokens": "3.5.0",
+          "Elsa.Workflows.Api": "3.5.0",
+          "Elsa.Workflows.Core": "3.5.0",
+          "Elsa.Workflows.Management": "3.5.0",
+          "Elsa.Workflows.Runtime": "3.5.0",
+          "FastEndpoints": "6.1.0",
+          "FastEndpoints.Security": "6.1.0",
+          "FastEndpoints.Swagger": "6.1.0",
+          "FluentStorage": "5.6.0",
+          "Fluid.Core": "2.24.0",
+          "Humanizer.Core": "2.14.1",
+          "IronCompress": "1.6.3",
+          "Jint": "4.3.0",
+          "LinqKit.Core": "1.2.8",
+          "Microsoft.Extensions.Caching.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Caching.Memory": "9.0.7",
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Json": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.DependencyModel": "9.0.7",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Http": "9.0.7",
+          "Microsoft.Extensions.Http.Resilience": "9.6.0",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "Microsoft.Extensions.Resilience": "9.6.0",
+          "Newtonsoft.Json": "13.0.3",
+          "Open.Linq.AsyncExtensions": "1.2.0",
+          "Polly": "8.6.0",
+          "Polly.Extensions": "8.6.0",
+          "Scrutor": "6.1.0",
+          "ShortGuid": "2.0.1",
+          "System.Linq.Async": "6.0.1",
+          "System.Linq.Dynamic.Core": "1.6.5",
+          "System.Text.Json": "9.0.7",
+          "ThrottleDebounce": "2.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Http.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Identity/3.5.0": {
+        "dependencies": {
+          "AspNetCore.Authentication.ApiKey": "9.0.0",
+          "Cronos": "0.11.0",
+          "DistributedLock.Core": "1.0.8",
+          "Elsa.Api.Common": "3.5.0",
+          "FastEndpoints": "6.1.0",
+          "FastEndpoints.Security": "6.1.0",
+          "FastEndpoints.Swagger": "6.1.0",
+          "Humanizer.Core": "2.14.1",
+          "IronCompress": "1.6.3",
+          "LinqKit.Core": "1.2.8",
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Json": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "Newtonsoft.Json": "13.0.3",
+          "ShortGuid": "2.0.1",
+          "System.Linq.Async": "6.0.1",
+          "System.Text.Json": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Identity.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.JavaScript/3.5.0": {
+        "dependencies": {
+          "Antlr4.Runtime.Standard": "4.13.1",
+          "Cronos": "0.11.0",
+          "DistributedLock.Core": "1.0.8",
+          "Elsa.Api.Common": "3.5.0",
+          "Elsa.Expressions": "3.5.0",
+          "Elsa.Workflows.Management": "3.5.0",
+          "FastEndpoints": "6.1.0",
+          "FastEndpoints.Security": "6.1.0",
+          "FastEndpoints.Swagger": "6.1.0",
+          "Humanizer.Core": "2.14.1",
+          "IronCompress": "1.6.3",
+          "Jint": "4.3.0",
+          "LinqKit.Core": "1.2.8",
+          "Microsoft.Extensions.Caching.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Caching.Memory": "9.0.7",
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Json": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.DependencyModel": "9.0.7",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "Newtonsoft.Json": "13.0.3",
+          "Scrutor": "6.1.0",
+          "ShortGuid": "2.0.1",
+          "System.Linq.Async": "6.0.1",
+          "System.Linq.Dynamic.Core": "1.6.5",
+          "System.Text.Json": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.JavaScript.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.KeyValues/3.5.0": {
+        "dependencies": {
+          "Cronos": "0.11.0",
+          "DistributedLock.Core": "1.0.8",
+          "Elsa.Common": "3.5.0",
+          "Elsa.Features": "3.5.0",
+          "IronCompress": "1.6.3",
+          "LinqKit.Core": "1.2.8",
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Json": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "System.Text.Json": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.KeyValues.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Labels/3.5.0": {
+        "dependencies": {
+          "Antlr4.Runtime.Standard": "4.13.1",
+          "Cronos": "0.11.0",
+          "DistributedLock.Core": "1.0.8",
+          "Elsa.Api.Common": "3.5.0",
+          "Elsa.Workflows.Core": "3.5.0",
+          "Elsa.Workflows.Management": "3.5.0",
+          "FastEndpoints": "6.1.0",
+          "FastEndpoints.Security": "6.1.0",
+          "FastEndpoints.Swagger": "6.1.0",
+          "Humanizer.Core": "2.14.1",
+          "IronCompress": "1.6.3",
+          "LinqKit.Core": "1.2.8",
+          "Microsoft.Extensions.Caching.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Caching.Memory": "9.0.7",
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Json": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.DependencyModel": "9.0.7",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "Newtonsoft.Json": "13.0.3",
+          "Open.Linq.AsyncExtensions": "1.2.0",
+          "Scrutor": "6.1.0",
+          "ShortGuid": "2.0.1",
+          "System.Linq.Async": "6.0.1",
+          "System.Linq.Dynamic.Core": "1.6.5",
+          "System.Text.Json": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Labels.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Liquid/3.5.0": {
+        "dependencies": {
+          "Antlr4.Runtime.Standard": "4.13.1",
+          "Cronos": "0.11.0",
+          "DistributedLock.Core": "1.0.8",
+          "Elsa.Expressions": "3.5.0",
+          "Elsa.Workflows.Core": "3.5.0",
+          "Elsa.Workflows.Management": "3.5.0",
+          "FastEndpoints": "6.1.0",
+          "FastEndpoints.Security": "6.1.0",
+          "FastEndpoints.Swagger": "6.1.0",
+          "Fluid.Core": "2.24.0",
+          "Humanizer.Core": "2.14.1",
+          "IronCompress": "1.6.3",
+          "LinqKit.Core": "1.2.8",
+          "Microsoft.Extensions.Caching.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Caching.Memory": "9.0.7",
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Json": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.DependencyModel": "9.0.7",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "Newtonsoft.Json": "13.0.3",
+          "Scrutor": "6.1.0",
+          "ShortGuid": "2.0.1",
+          "System.Linq.Async": "6.0.1",
+          "System.Linq.Dynamic.Core": "1.6.5",
+          "System.Text.Json": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Liquid.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Mediator/3.5.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Mediator.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Resilience/3.5.0": {
+        "dependencies": {
+          "Antlr4.Runtime.Standard": "4.13.1",
+          "Cronos": "0.11.0",
+          "DistributedLock.Core": "1.0.8",
+          "DistributedLock.FileSystem": "1.0.3",
+          "Elsa.Api.Common": "3.5.0",
+          "Elsa.Resilience.Core": "3.5.0",
+          "Elsa.Workflows.Runtime": "3.5.0",
+          "FastEndpoints": "6.1.0",
+          "FastEndpoints.Security": "6.1.0",
+          "FastEndpoints.Swagger": "6.1.0",
+          "Humanizer.Core": "2.14.1",
+          "IronCompress": "1.6.3",
+          "LinqKit.Core": "1.2.8",
+          "Microsoft.Extensions.Caching.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Caching.Memory": "9.0.7",
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Json": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.DependencyModel": "9.0.7",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "Newtonsoft.Json": "13.0.3",
+          "Open.Linq.AsyncExtensions": "1.2.0",
+          "Polly": "8.6.0",
+          "Polly.Extensions": "8.6.0",
+          "Scrutor": "6.1.0",
+          "ShortGuid": "2.0.1",
+          "System.Linq.Async": "6.0.1",
+          "System.Linq.Dynamic.Core": "1.6.5",
+          "System.Text.Json": "9.0.7",
+          "ThrottleDebounce": "2.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Resilience.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Resilience.Core/3.5.0": {
+        "dependencies": {
+          "Cronos": "0.11.0",
+          "DistributedLock.Core": "1.0.8",
+          "Elsa.Workflows.Core": "3.5.0",
+          "Humanizer.Core": "2.14.1",
+          "IronCompress": "1.6.3",
+          "LinqKit.Core": "1.2.8",
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Json": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "Newtonsoft.Json": "13.0.3",
+          "Polly": "8.6.0",
+          "Polly.Extensions": "8.6.0",
+          "ShortGuid": "2.0.1",
+          "System.Linq.Async": "6.0.1",
+          "System.Text.Json": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Resilience.Core.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.SasTokens/3.5.0": {
+        "dependencies": {
+          "Elsa.Features": "3.5.0",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.SasTokens.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Scheduling/3.5.0": {
+        "dependencies": {
+          "Antlr4.Runtime.Standard": "4.13.1",
+          "Cronos": "0.11.0",
+          "DistributedLock.Core": "1.0.8",
+          "DistributedLock.FileSystem": "1.0.3",
+          "Elsa.Workflows.Runtime": "3.5.0",
+          "FastEndpoints": "6.1.0",
+          "FastEndpoints.Security": "6.1.0",
+          "FastEndpoints.Swagger": "6.1.0",
+          "Humanizer.Core": "2.14.1",
+          "IronCompress": "1.6.3",
+          "LinqKit.Core": "1.2.8",
+          "Microsoft.Extensions.Caching.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Caching.Memory": "9.0.7",
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Json": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.DependencyModel": "9.0.7",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "Newtonsoft.Json": "13.0.3",
+          "Open.Linq.AsyncExtensions": "1.2.0",
+          "Scrutor": "6.1.0",
+          "ShortGuid": "2.0.1",
+          "System.Linq.Async": "6.0.1",
+          "System.Linq.Dynamic.Core": "1.6.5",
+          "System.Text.Json": "9.0.7",
+          "ThrottleDebounce": "2.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Scheduling.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Studio/3.5.0": {
+        "dependencies": {
+          "Elsa.Studio.Dashboard": "3.5.0",
+          "Elsa.Studio.Shell": "3.5.0",
+          "Elsa.Studio.Workflows": "3.5.0"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Studio.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Studio.ActivityPortProviders/3.5.0": {
+        "dependencies": {
+          "Elsa.Studio.Core": "3.5.0",
+          "Elsa.Studio.Workflows.Core": "3.5.0"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Studio.ActivityPortProviders.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Studio.Core/3.5.0": {
+        "dependencies": {
+          "Blazored.FluentValidation": "2.2.0",
+          "Blazored.LocalStorage": "4.5.0",
+          "CodeBeam.MudBlazor.Extensions": "8.2.4",
+          "Elsa.Api.Client": "3.5.0",
+          "FluentValidation": "12.0.0",
+          "Microsoft.AspNetCore.Components.Authorization": "8.0.18",
+          "Microsoft.AspNetCore.Components.CustomElements": "8.0.18",
+          "Microsoft.AspNetCore.Components.Web": "8.0.18",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.JSInterop": "8.0.18",
+          "MudBlazor": "8.11.0",
+          "Radzen.Blazor": "7.1.7",
+          "ShortGuid": "2.0.1",
+          "ThrottleDebounce": "2.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Studio.Core.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Studio.Core.BlazorWasm/3.5.0": {
+        "dependencies": {
+          "Blazored.LocalStorage": "4.5.0",
+          "Elsa.Studio.Core": "3.5.0",
+          "Elsa.Studio.Shared": "3.5.0"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Studio.Core.BlazorWasm.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Studio.Dashboard/3.5.0": {
+        "dependencies": {
+          "Elsa.Studio.Shared": "3.5.0",
+          "Elsa.Studio.Workflows": "3.5.0"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Studio.Dashboard.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Studio.DomInterop/3.5.0": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Components": "8.0.18",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.JSInterop": "8.0.18"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Studio.DomInterop.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Studio.Login/3.5.0": {
+        "dependencies": {
+          "Blazored.LocalStorage": "4.5.0",
+          "Elsa.Studio.Core": "3.5.0",
+          "Elsa.Studio.Shared": "3.5.0",
+          "Microsoft.AspNetCore.WebUtilities": "8.0.18"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Studio.Login.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Studio.Login.BlazorWasm/3.5.0": {
+        "dependencies": {
+          "Elsa.Studio.Login": "3.5.0"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Studio.Login.BlazorWasm.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Studio.Shared/3.5.0": {
+        "dependencies": {
+          "BlazorMonaco": "3.3.0",
+          "Blazored.LocalStorage": "4.5.0",
+          "Elsa.Studio.Core": "3.5.0",
+          "Elsa.Studio.DomInterop": "3.5.0"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Studio.Shared.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Studio.Shell/3.5.0": {
+        "dependencies": {
+          "Elsa.Studio.Core": "3.5.0",
+          "Elsa.Studio.Shared": "3.5.0"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Studio.Shell.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Studio.UIHints/3.5.0": {
+        "dependencies": {
+          "Elsa.Studio.Shared": "3.5.0",
+          "Elsa.Studio.Workflows.Core": "3.5.0"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Studio.UIHints.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Studio.Workflows/3.5.0": {
+        "dependencies": {
+          "Elsa.Studio.ActivityPortProviders": "3.5.0",
+          "Elsa.Studio.DomInterop": "3.5.0",
+          "Elsa.Studio.Shared": "3.5.0",
+          "Elsa.Studio.UIHints": "3.5.0",
+          "Elsa.Studio.Workflows.Core": "3.5.0",
+          "Elsa.Studio.Workflows.Designer": "3.5.0",
+          "Microsoft.AspNetCore.SignalR.Client": "8.0.18"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Studio.Workflows.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Studio.Workflows.Core/3.5.0": {
+        "dependencies": {
+          "Elsa.Studio.Core": "3.5.0",
+          "Elsa.Studio.Shared": "3.5.0",
+          "Microsoft.AspNetCore.Components": "8.0.18"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Studio.Workflows.Core.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Studio.Workflows.Designer/3.5.0": {
+        "dependencies": {
+          "Elsa.Studio.Core": "3.5.0",
+          "Elsa.Studio.Workflows.Core": "3.5.0"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Studio.Workflows.Designer.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Tenants/3.5.0": {
+        "dependencies": {
+          "Cronos": "0.11.0",
+          "DistributedLock.Core": "1.0.8",
+          "Elsa.Api.Common": "3.5.0",
+          "Elsa.Common": "3.5.0",
+          "Elsa.Features": "3.5.0",
+          "FastEndpoints": "6.1.0",
+          "FastEndpoints.Security": "6.1.0",
+          "FastEndpoints.Swagger": "6.1.0",
+          "Humanizer.Core": "2.14.1",
+          "IronCompress": "1.6.3",
+          "LinqKit.Core": "1.2.8",
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Json": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "Newtonsoft.Json": "13.0.3",
+          "ShortGuid": "2.0.1",
+          "System.Linq.Async": "6.0.1",
+          "System.Text.Json": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Tenants.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Webhooks/3.5.0": {
+        "dependencies": {
+          "Antlr4.Runtime.Standard": "4.13.1",
+          "Cronos": "0.11.0",
+          "DistributedLock.Core": "1.0.8",
+          "DistributedLock.FileSystem": "1.0.3",
+          "Elsa.Workflows.Runtime": "3.5.0",
+          "FastEndpoints": "6.1.0",
+          "FastEndpoints.Security": "6.1.0",
+          "FastEndpoints.Swagger": "6.1.0",
+          "Humanizer.Core": "2.14.1",
+          "IronCompress": "1.6.3",
+          "LinqKit.Core": "1.2.8",
+          "Microsoft.Extensions.Caching.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Caching.Memory": "9.0.7",
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Json": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.DependencyModel": "9.0.7",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Http": "9.0.7",
+          "Microsoft.Extensions.Http.Polly": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "Newtonsoft.Json": "13.0.3",
+          "Open.Linq.AsyncExtensions": "1.2.0",
+          "Polly": "8.6.0",
+          "Polly.Extensions.Http": "3.0.0",
+          "Scrutor": "6.1.0",
+          "ShortGuid": "2.0.1",
+          "System.Linq.Async": "6.0.1",
+          "System.Linq.Dynamic.Core": "1.6.5",
+          "System.Text.Json": "9.0.7",
+          "ThrottleDebounce": "2.0.1",
+          "WebhooksCore": "0.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Webhooks.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Workflows.Api/3.5.0": {
+        "dependencies": {
+          "Antlr4.Runtime.Standard": "4.13.1",
+          "Cronos": "0.11.0",
+          "DistributedLock.Core": "1.0.8",
+          "DistributedLock.FileSystem": "1.0.3",
+          "Elsa.Api.Common": "3.5.0",
+          "Elsa.JavaScript": "3.5.0",
+          "Elsa.SasTokens": "3.5.0",
+          "Elsa.Workflows.Management": "3.5.0",
+          "Elsa.Workflows.Runtime": "3.5.0",
+          "FastEndpoints": "6.1.0",
+          "FastEndpoints.Security": "6.1.0",
+          "FastEndpoints.Swagger": "6.1.0",
+          "Humanizer.Core": "2.14.1",
+          "IronCompress": "1.6.3",
+          "Jint": "4.3.0",
+          "LinqKit.Core": "1.2.8",
+          "Microsoft.Extensions.Caching.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Caching.Memory": "9.0.7",
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Json": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.DependencyModel": "9.0.7",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "Newtonsoft.Json": "13.0.3",
+          "Open.Linq.AsyncExtensions": "1.2.0",
+          "Scrutor": "6.1.0",
+          "ShortGuid": "2.0.1",
+          "System.Linq.Async": "6.0.1",
+          "System.Linq.Dynamic.Core": "1.6.5",
+          "System.Text.Json": "9.0.7",
+          "ThrottleDebounce": "2.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Workflows.Api.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Workflows.Core/3.5.0": {
+        "dependencies": {
+          "Cronos": "0.11.0",
+          "DistributedLock.Core": "1.0.8",
+          "Elsa.Common": "3.5.0",
+          "Elsa.Expressions": "3.5.0",
+          "Humanizer.Core": "2.14.1",
+          "IronCompress": "1.6.3",
+          "LinqKit.Core": "1.2.8",
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Json": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "Newtonsoft.Json": "13.0.3",
+          "ShortGuid": "2.0.1",
+          "System.Linq.Async": "6.0.1",
+          "System.Text.Json": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Workflows.Core.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Workflows.Management/3.5.0": {
+        "dependencies": {
+          "Antlr4.Runtime.Standard": "4.13.1",
+          "Cronos": "0.11.0",
+          "DistributedLock.Core": "1.0.8",
+          "Elsa.Api.Common": "3.5.0",
+          "Elsa.Caching": "3.5.0",
+          "Elsa.Dsl": "3.5.0",
+          "Elsa.Workflows.Core": "3.5.0",
+          "FastEndpoints": "6.1.0",
+          "FastEndpoints.Security": "6.1.0",
+          "FastEndpoints.Swagger": "6.1.0",
+          "Humanizer.Core": "2.14.1",
+          "IronCompress": "1.6.3",
+          "LinqKit.Core": "1.2.8",
+          "Microsoft.Extensions.Caching.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Caching.Memory": "9.0.7",
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Json": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.DependencyModel": "9.0.7",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "Newtonsoft.Json": "13.0.3",
+          "Scrutor": "6.1.0",
+          "ShortGuid": "2.0.1",
+          "System.Linq.Async": "6.0.1",
+          "System.Linq.Dynamic.Core": "1.6.5",
+          "System.Text.Json": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Workflows.Management.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "Elsa.Workflows.Runtime/3.5.0": {
+        "dependencies": {
+          "Antlr4.Runtime.Standard": "4.13.1",
+          "Cronos": "0.11.0",
+          "DistributedLock.Core": "1.0.8",
+          "DistributedLock.FileSystem": "1.0.3",
+          "Elsa.Caching": "3.5.0",
+          "Elsa.KeyValues": "3.5.0",
+          "Elsa.Tenants": "3.5.0",
+          "Elsa.Workflows.Core": "3.5.0",
+          "Elsa.Workflows.Management": "3.5.0",
+          "FastEndpoints": "6.1.0",
+          "FastEndpoints.Security": "6.1.0",
+          "FastEndpoints.Swagger": "6.1.0",
+          "Humanizer.Core": "2.14.1",
+          "IronCompress": "1.6.3",
+          "LinqKit.Core": "1.2.8",
+          "Microsoft.Extensions.Caching.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Caching.Memory": "9.0.7",
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Json": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.DependencyModel": "9.0.7",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "Newtonsoft.Json": "13.0.3",
+          "Open.Linq.AsyncExtensions": "1.2.0",
+          "Scrutor": "6.1.0",
+          "ShortGuid": "2.0.1",
+          "System.Linq.Async": "6.0.1",
+          "System.Linq.Dynamic.Core": "1.6.5",
+          "System.Text.Json": "9.0.7",
+          "ThrottleDebounce": "2.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/Elsa.Workflows.Runtime.dll": {
+            "assemblyVersion": "3.5.0.0",
+            "fileVersion": "3.5.0.0"
+          }
+        }
+      },
+      "FastEndpoints/6.1.0": {
+        "dependencies": {
+          "FastEndpoints.Attributes": "6.1.0",
+          "FastEndpoints.Messaging.Core": "6.1.0",
+          "FluentValidation": "12.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/FastEndpoints.dll": {
+            "assemblyVersion": "6.1.0.0",
+            "fileVersion": "6.1.0.0"
+          }
+        }
+      },
+      "FastEndpoints.Attributes/6.1.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Primitives": "9.0.7"
+        },
+        "runtime": {
+          "lib/netstandard2.0/FastEndpoints.Attributes.dll": {
+            "assemblyVersion": "6.1.0.0",
+            "fileVersion": "6.1.0.0"
+          }
+        }
+      },
+      "FastEndpoints.Messaging.Core/6.1.0": {
+        "runtime": {
+          "lib/netstandard2.1/FastEndpoints.Messaging.Core.dll": {
+            "assemblyVersion": "6.1.0.0",
+            "fileVersion": "6.1.0.0"
+          }
+        }
+      },
+      "FastEndpoints.Security/6.1.0": {
+        "dependencies": {
+          "FastEndpoints": "6.1.0",
+          "Microsoft.AspNetCore.Authentication.JwtBearer": "8.0.15"
+        },
+        "runtime": {
+          "lib/net8.0/FastEndpoints.Security.dll": {
+            "assemblyVersion": "6.1.0.0",
+            "fileVersion": "6.1.0.0"
+          }
+        }
+      },
+      "FastEndpoints.Swagger/6.1.0": {
+        "dependencies": {
+          "FastEndpoints": "6.1.0",
+          "NSwag.AspNetCore": "14.4.0"
+        },
+        "runtime": {
+          "lib/net8.0/FastEndpoints.Swagger.dll": {
+            "assemblyVersion": "6.1.0.0",
+            "fileVersion": "6.1.0.0"
+          }
+        }
+      },
+      "FluentStorage/5.6.0": {
+        "dependencies": {
+          "Microsoft.IO.RecyclableMemoryStream": "3.0.1",
+          "System.Text.Json": "9.0.7",
+          "System.Threading.Thread": "4.3.0",
+          "TestableIO.System.IO.Abstractions.Wrappers": "21.0.22"
+        },
+        "runtime": {
+          "lib/net6.0/FluentStorage.dll": {
+            "assemblyVersion": "5.6.0.0",
+            "fileVersion": "5.6.0.0"
+          }
+        }
+      },
+      "FluentValidation/12.0.0": {
+        "runtime": {
+          "lib/net8.0/FluentValidation.dll": {
+            "assemblyVersion": "12.0.0.0",
+            "fileVersion": "12.0.0.0"
+          }
+        }
+      },
+      "Fluid.Core/2.24.0": {
+        "dependencies": {
+          "Microsoft.Extensions.FileProviders.Abstractions": "9.0.7",
+          "Parlot": "1.3.5",
+          "TimeZoneConverter": "7.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/Fluid.dll": {
+            "assemblyVersion": "2.24.0.0",
+            "fileVersion": "2.24.0.0"
+          }
+        }
+      },
+      "Humanizer.Core/2.14.1": {
+        "runtime": {
+          "lib/net6.0/Humanizer.dll": {
+            "assemblyVersion": "2.14.0.0",
+            "fileVersion": "2.14.1.48190"
+          }
+        }
+      },
+      "IronCompress/1.6.3": {
+        "dependencies": {
+          "Snappier": "1.1.6",
+          "ZstdSharp.Port": "0.8.1"
+        },
+        "runtime": {
+          "lib/net8.0/IronCompress.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.6.3.0"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/linux-arm64/native/libnironcompress.so": {
+            "rid": "linux-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-x64/native/libnironcompress.so": {
+            "rid": "linux-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/osx-arm64/native/libnironcompress.dylib": {
+            "rid": "osx-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/nironcompress.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Jint/4.3.0": {
+        "dependencies": {
+          "Acornima": "1.1.1"
+        },
+        "runtime": {
+          "lib/net8.0/Jint.dll": {
+            "assemblyVersion": "4.3.0.0",
+            "fileVersion": "4.0.0.0"
+          }
+        }
+      },
+      "LinqKit.Core/1.2.8": {
+        "runtime": {
+          "lib/netstandard2.1/LinqKit.Core.dll": {
+            "assemblyVersion": "1.2.8.0",
+            "fileVersion": "1.2.8.0"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Authentication.JwtBearer/8.0.15": {
+        "dependencies": {
+          "Microsoft.IdentityModel.Protocols.OpenIdConnect": "7.1.2"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Authentication.JwtBearer.dll": {
+            "assemblyVersion": "8.0.15.0",
+            "fileVersion": "8.0.1525.16505"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Authorization/8.0.18": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Metadata": "8.0.18",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Authorization.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1825.31706"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Components/8.0.18": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Authorization": "8.0.18",
+          "Microsoft.AspNetCore.Components.Analyzers": "8.0.18"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Components.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1825.31706"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Components.Analyzers/8.0.18": {},
+      "Microsoft.AspNetCore.Components.Authorization/8.0.18": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Authorization": "8.0.18",
+          "Microsoft.AspNetCore.Components": "8.0.18"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Components.Authorization.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1825.31706"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Components.CustomElements/8.0.18": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Components.Web": "8.0.18"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Components.CustomElements.dll": {
+            "assemblyVersion": "8.0.18.0",
+            "fileVersion": "8.0.1825.31706"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Components.Forms/8.0.18": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Components": "8.0.18"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Components.Forms.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1825.31706"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Components.Web/8.0.18": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Components": "8.0.18",
+          "Microsoft.AspNetCore.Components.Forms": "8.0.18",
+          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.Primitives": "9.0.7",
+          "Microsoft.JSInterop": "8.0.18",
+          "System.IO.Pipelines": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Components.Web.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1825.31706"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Components.WebAssembly/8.0.5": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Components.Web": "8.0.18",
+          "Microsoft.Extensions.Configuration.Binder": "9.0.7",
+          "Microsoft.Extensions.Configuration.Json": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "Microsoft.JSInterop.WebAssembly": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Components.WebAssembly.dll": {
+            "assemblyVersion": "8.0.5.0",
+            "fileVersion": "8.0.524.22404"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Components.WebAssembly.Server/7.0.0": {
+        "runtime": {
+          "lib/net7.0/Microsoft.AspNetCore.Components.WebAssembly.Server.dll": {
+            "assemblyVersion": "7.0.0.0",
+            "fileVersion": "7.0.22.51819"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Connections.Abstractions/8.0.18": {
+        "dependencies": {
+          "Microsoft.Extensions.Features": "8.0.18",
+          "System.IO.Pipelines": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Connections.Abstractions.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1825.31706"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Http.Connections.Client/8.0.18": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Http.Connections.Common": "8.0.18",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Http.Connections.Client.dll": {
+            "assemblyVersion": "8.0.18.0",
+            "fileVersion": "8.0.1825.31706"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Http.Connections.Common/8.0.18": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Connections.Abstractions": "8.0.18"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Http.Connections.Common.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1825.31706"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.Metadata/8.0.18": {
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.Metadata.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1825.31706"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.SignalR.Client/8.0.18": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Http.Connections.Client": "8.0.18",
+          "Microsoft.AspNetCore.SignalR.Client.Core": "8.0.18"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.SignalR.Client.dll": {
+            "assemblyVersion": "8.0.18.0",
+            "fileVersion": "8.0.1825.31706"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.SignalR.Client.Core/8.0.18": {
+        "dependencies": {
+          "Microsoft.AspNetCore.SignalR.Common": "8.0.18",
+          "Microsoft.AspNetCore.SignalR.Protocols.Json": "8.0.18",
+          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "System.Threading.Channels": "8.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.SignalR.Client.Core.dll": {
+            "assemblyVersion": "8.0.18.0",
+            "fileVersion": "8.0.1825.31706"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.SignalR.Common/8.0.18": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Connections.Abstractions": "8.0.18",
+          "Microsoft.Extensions.Options": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.SignalR.Common.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1825.31706"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.SignalR.Protocols.Json/8.0.18": {
+        "dependencies": {
+          "Microsoft.AspNetCore.SignalR.Common": "8.0.18"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.SignalR.Protocols.Json.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1825.31706"
+          }
+        }
+      },
+      "Microsoft.AspNetCore.WebUtilities/8.0.18": {
+        "dependencies": {
+          "Microsoft.Net.Http.Headers": "8.0.18",
+          "System.IO.Pipelines": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.AspNetCore.WebUtilities.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1825.31706"
+          }
+        }
+      },
+      "Microsoft.Bcl.AsyncInterfaces/6.0.0": {
+        "runtime": {
+          "lib/netstandard2.1/Microsoft.Bcl.AsyncInterfaces.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.0.21.52210"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis.Analyzers/3.11.0": {},
+      "Microsoft.CodeAnalysis.Common/4.14.0": {
+        "dependencies": {
+          "Microsoft.CodeAnalysis.Analyzers": "3.11.0",
+          "System.Collections.Immutable": "9.0.0",
+          "System.Reflection.Metadata": "9.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.CodeAnalysis.dll": {
+            "assemblyVersion": "4.14.0.0",
+            "fileVersion": "4.1400.25.26210"
+          }
+        },
+        "resources": {
+          "lib/net8.0/cs/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "cs"
+          },
+          "lib/net8.0/de/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net8.0/es/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net8.0/fr/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net8.0/it/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net8.0/ja/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/net8.0/ko/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "ko"
+          },
+          "lib/net8.0/pl/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net8.0/pt-BR/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "pt-BR"
+          },
+          "lib/net8.0/ru/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net8.0/tr/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/net8.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "zh-Hans"
+          },
+          "lib/net8.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis.CSharp/4.14.0": {
+        "dependencies": {
+          "Microsoft.CodeAnalysis.Analyzers": "3.11.0",
+          "Microsoft.CodeAnalysis.Common": "4.14.0",
+          "System.Collections.Immutable": "9.0.0",
+          "System.Reflection.Metadata": "9.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.CodeAnalysis.CSharp.dll": {
+            "assemblyVersion": "4.14.0.0",
+            "fileVersion": "4.1400.25.26210"
+          }
+        },
+        "resources": {
+          "lib/net8.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "cs"
+          },
+          "lib/net8.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net8.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net8.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net8.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net8.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/net8.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "ko"
+          },
+          "lib/net8.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "pt-BR"
+          },
+          "lib/net8.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net8.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "zh-Hans"
+          },
+          "lib/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis.CSharp.Scripting/4.14.0": {
+        "dependencies": {
+          "Microsoft.CSharp": "4.7.0",
+          "Microsoft.CodeAnalysis.Analyzers": "3.11.0",
+          "Microsoft.CodeAnalysis.CSharp": "4.14.0",
+          "Microsoft.CodeAnalysis.Common": "4.14.0",
+          "Microsoft.CodeAnalysis.Scripting.Common": "4.14.0",
+          "System.Collections.Immutable": "9.0.0",
+          "System.Reflection.Metadata": "9.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.CodeAnalysis.CSharp.Scripting.dll": {
+            "assemblyVersion": "4.14.0.0",
+            "fileVersion": "4.1400.25.26210"
+          }
+        },
+        "resources": {
+          "lib/net8.0/cs/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll": {
+            "locale": "cs"
+          },
+          "lib/net8.0/de/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net8.0/es/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net8.0/fr/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net8.0/it/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net8.0/ja/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/net8.0/ko/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll": {
+            "locale": "ko"
+          },
+          "lib/net8.0/pl/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net8.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll": {
+            "locale": "pt-BR"
+          },
+          "lib/net8.0/ru/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net8.0/tr/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/net8.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll": {
+            "locale": "zh-Hans"
+          },
+          "lib/net8.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis.Scripting.Common/4.14.0": {
+        "dependencies": {
+          "Microsoft.CodeAnalysis.Analyzers": "3.11.0",
+          "Microsoft.CodeAnalysis.Common": "4.14.0",
+          "System.Collections.Immutable": "9.0.0",
+          "System.Reflection.Metadata": "9.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.CodeAnalysis.Scripting.dll": {
+            "assemblyVersion": "4.14.0.0",
+            "fileVersion": "4.1400.25.26210"
+          }
+        },
+        "resources": {
+          "lib/net8.0/cs/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "cs"
+          },
+          "lib/net8.0/de/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net8.0/es/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net8.0/fr/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net8.0/it/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net8.0/ja/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/net8.0/ko/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "ko"
+          },
+          "lib/net8.0/pl/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net8.0/pt-BR/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "pt-BR"
+          },
+          "lib/net8.0/ru/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net8.0/tr/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/net8.0/zh-Hans/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "zh-Hans"
+          },
+          "lib/net8.0/zh-Hant/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "Microsoft.CSharp/4.7.0": {},
+      "Microsoft.Data.Sqlite/9.0.7": {
+        "dependencies": {
+          "Microsoft.Data.Sqlite.Core": "9.0.7",
+          "SQLitePCLRaw.bundle_e_sqlite3": "2.1.10",
+          "SQLitePCLRaw.core": "2.1.10"
+        }
+      },
+      "Microsoft.Data.Sqlite.Core/9.0.7": {
+        "dependencies": {
+          "SQLitePCLRaw.core": "2.1.10"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Data.Sqlite.dll": {
+            "assemblyVersion": "9.0.7.0",
+            "fileVersion": "9.0.725.31607"
+          }
+        }
+      },
+      "Microsoft.EntityFrameworkCore/9.0.7": {
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore.Abstractions": "9.0.7",
+          "Microsoft.EntityFrameworkCore.Analyzers": "9.0.7",
+          "Microsoft.Extensions.Caching.Memory": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.EntityFrameworkCore.dll": {
+            "assemblyVersion": "9.0.7.0",
+            "fileVersion": "9.0.725.31607"
+          }
+        }
+      },
+      "Microsoft.EntityFrameworkCore.Abstractions/9.0.7": {
+        "runtime": {
+          "lib/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll": {
+            "assemblyVersion": "9.0.7.0",
+            "fileVersion": "9.0.725.31607"
+          }
+        }
+      },
+      "Microsoft.EntityFrameworkCore.Analyzers/9.0.7": {},
+      "Microsoft.EntityFrameworkCore.Relational/9.0.7": {
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore": "9.0.7",
+          "Microsoft.Extensions.Caching.Memory": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.EntityFrameworkCore.Relational.dll": {
+            "assemblyVersion": "9.0.7.0",
+            "fileVersion": "9.0.725.31607"
+          }
+        }
+      },
+      "Microsoft.EntityFrameworkCore.Sqlite/9.0.7": {
+        "dependencies": {
+          "Microsoft.EntityFrameworkCore.Sqlite.Core": "9.0.7",
+          "Microsoft.Extensions.Caching.Memory": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.DependencyModel": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "SQLitePCLRaw.bundle_e_sqlite3": "2.1.10",
+          "SQLitePCLRaw.core": "2.1.10",
+          "System.Text.Json": "9.0.7"
+        }
+      },
+      "Microsoft.EntityFrameworkCore.Sqlite.Core/9.0.7": {
+        "dependencies": {
+          "Microsoft.Data.Sqlite.Core": "9.0.7",
+          "Microsoft.EntityFrameworkCore.Relational": "9.0.7",
+          "Microsoft.Extensions.Caching.Memory": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.DependencyModel": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "SQLitePCLRaw.core": "2.1.10",
+          "System.Text.Json": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.EntityFrameworkCore.Sqlite.dll": {
+            "assemblyVersion": "9.0.7.0",
+            "fileVersion": "9.0.725.31607"
+          }
+        }
+      },
+      "Microsoft.Extensions.AmbientMetadata.Application/9.6.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.AmbientMetadata.Application.dll": {
+            "assemblyVersion": "9.6.0.0",
+            "fileVersion": "9.600.25.31002"
+          }
+        }
+      },
+      "Microsoft.Extensions.ApiDescription.Server/8.0.14": {},
+      "Microsoft.Extensions.Caching.Abstractions/9.0.7": {
+        "dependencies": {
+          "Microsoft.Extensions.Primitives": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Caching.Abstractions.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.725.31616"
+          }
+        }
+      },
+      "Microsoft.Extensions.Caching.Memory/9.0.7": {
+        "dependencies": {
+          "Microsoft.Extensions.Caching.Abstractions": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Primitives": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Caching.Memory.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.725.31616"
+          }
+        }
+      },
+      "Microsoft.Extensions.Compliance.Abstractions/9.6.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.ObjectPool": "8.0.17"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Compliance.Abstractions.dll": {
+            "assemblyVersion": "9.6.0.0",
+            "fileVersion": "9.600.25.31002"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration/9.0.7": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Primitives": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Configuration.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.725.31616"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.Abstractions/9.0.7": {
+        "dependencies": {
+          "Microsoft.Extensions.Primitives": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Configuration.Abstractions.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.725.31616"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.Binder/9.0.7": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Configuration.Binder.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.725.31616"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.FileExtensions/9.0.7": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.FileProviders.Abstractions": "9.0.7",
+          "Microsoft.Extensions.FileProviders.Physical": "9.0.7",
+          "Microsoft.Extensions.Primitives": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Configuration.FileExtensions.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.725.31616"
+          }
+        }
+      },
+      "Microsoft.Extensions.Configuration.Json/9.0.7": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.FileExtensions": "9.0.7",
+          "Microsoft.Extensions.FileProviders.Abstractions": "9.0.7",
+          "System.Text.Json": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Configuration.Json.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.725.31616"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection/9.0.7": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.DependencyInjection.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.725.31616"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection.Abstractions/9.0.8": {
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.825.36511"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection.AutoActivation/9.6.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.DependencyInjection.AutoActivation.dll": {
+            "assemblyVersion": "9.6.0.0",
+            "fileVersion": "9.600.25.31002"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyModel/9.0.7": {
+        "dependencies": {
+          "System.Text.Encodings.Web": "9.0.7",
+          "System.Text.Json": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.DependencyModel.dll": {
+            "assemblyVersion": "9.0.0.7",
+            "fileVersion": "9.0.725.31616"
+          }
+        }
+      },
+      "Microsoft.Extensions.Diagnostics/9.0.7": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Diagnostics.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Diagnostics.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.725.31616"
+          }
+        }
+      },
+      "Microsoft.Extensions.Diagnostics.Abstractions/9.0.7": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "System.Diagnostics.DiagnosticSource": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Diagnostics.Abstractions.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.725.31616"
+          }
+        }
+      },
+      "Microsoft.Extensions.Diagnostics.ExceptionSummarization/9.6.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Diagnostics.ExceptionSummarization.dll": {
+            "assemblyVersion": "9.6.0.0",
+            "fileVersion": "9.600.25.31002"
+          }
+        }
+      },
+      "Microsoft.Extensions.Features/8.0.18": {
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Features.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1825.31706"
+          }
+        }
+      },
+      "Microsoft.Extensions.FileProviders.Abstractions/9.0.7": {
+        "dependencies": {
+          "Microsoft.Extensions.Primitives": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.FileProviders.Abstractions.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.725.31616"
+          }
+        }
+      },
+      "Microsoft.Extensions.FileProviders.Embedded/8.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.FileProviders.Abstractions": "9.0.7"
+        }
+      },
+      "Microsoft.Extensions.FileProviders.Physical/9.0.7": {
+        "dependencies": {
+          "Microsoft.Extensions.FileProviders.Abstractions": "9.0.7",
+          "Microsoft.Extensions.FileSystemGlobbing": "9.0.7",
+          "Microsoft.Extensions.Primitives": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.FileProviders.Physical.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.725.31616"
+          }
+        }
+      },
+      "Microsoft.Extensions.FileSystemGlobbing/9.0.7": {
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.FileSystemGlobbing.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.725.31616"
+          }
+        }
+      },
+      "Microsoft.Extensions.Hosting.Abstractions/9.0.7": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.Diagnostics.Abstractions": "9.0.7",
+          "Microsoft.Extensions.FileProviders.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Hosting.Abstractions.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.725.31616"
+          }
+        }
+      },
+      "Microsoft.Extensions.Http/9.0.7": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.Diagnostics": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Http.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.725.31616"
+          }
+        }
+      },
+      "Microsoft.Extensions.Http.Diagnostics/9.6.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.AutoActivation": "9.6.0",
+          "Microsoft.Extensions.Http": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "Microsoft.Extensions.Telemetry": "9.6.0",
+          "System.IO.Pipelines": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Http.Diagnostics.dll": {
+            "assemblyVersion": "9.6.0.0",
+            "fileVersion": "9.600.25.31002"
+          }
+        }
+      },
+      "Microsoft.Extensions.Http.Polly/9.0.7": {
+        "dependencies": {
+          "Microsoft.Extensions.Http": "9.0.7",
+          "Polly": "8.6.0",
+          "Polly.Extensions.Http": "3.0.0"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Microsoft.Extensions.Http.Polly.dll": {
+            "assemblyVersion": "9.0.7.0",
+            "fileVersion": "9.0.725.31702"
+          }
+        }
+      },
+      "Microsoft.Extensions.Http.Resilience/9.6.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Binder": "9.0.7",
+          "Microsoft.Extensions.Http.Diagnostics": "9.6.0",
+          "Microsoft.Extensions.ObjectPool": "8.0.17",
+          "Microsoft.Extensions.Resilience": "9.6.0"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Http.Resilience.dll": {
+            "assemblyVersion": "9.6.0.0",
+            "fileVersion": "9.600.25.31002"
+          }
+        }
+      },
+      "Microsoft.Extensions.Localization/8.0.12": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.Localization.Abstractions": "8.0.12",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Localization.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1224.60312"
+          }
+        }
+      },
+      "Microsoft.Extensions.Localization.Abstractions/8.0.12": {
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Localization.Abstractions.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1224.60312"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging/9.0.7": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Logging.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.725.31616"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging.Abstractions/9.0.7": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "System.Diagnostics.DiagnosticSource": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Logging.Abstractions.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.725.31616"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging.Configuration/8.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration": "9.0.7",
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Binder": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Logging.Configuration.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610"
+          }
+        }
+      },
+      "Microsoft.Extensions.ObjectPool/8.0.17": {
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.ObjectPool.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1725.26609"
+          }
+        }
+      },
+      "Microsoft.Extensions.Options/9.0.7": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.Primitives": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Options.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.725.31616"
+          }
+        }
+      },
+      "Microsoft.Extensions.Options.ConfigurationExtensions/9.0.7": {
+        "dependencies": {
+          "Microsoft.Extensions.Configuration.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Configuration.Binder": "9.0.7",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Microsoft.Extensions.Primitives": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Options.ConfigurationExtensions.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.725.31616"
+          }
+        }
+      },
+      "Microsoft.Extensions.Primitives/9.0.7": {
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Primitives.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.725.31616"
+          }
+        }
+      },
+      "Microsoft.Extensions.Resilience/9.6.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Diagnostics": "9.0.7",
+          "Microsoft.Extensions.Diagnostics.ExceptionSummarization": "9.6.0",
+          "Microsoft.Extensions.Options.ConfigurationExtensions": "9.0.7",
+          "Microsoft.Extensions.Telemetry.Abstractions": "9.6.0",
+          "Polly.Extensions": "8.6.0",
+          "Polly.RateLimiting": "8.4.2"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Resilience.dll": {
+            "assemblyVersion": "9.6.0.0",
+            "fileVersion": "9.600.25.31002"
+          }
+        }
+      },
+      "Microsoft.Extensions.Telemetry/9.6.0": {
+        "dependencies": {
+          "Microsoft.Extensions.AmbientMetadata.Application": "9.6.0",
+          "Microsoft.Extensions.DependencyInjection.AutoActivation": "9.6.0",
+          "Microsoft.Extensions.Logging.Configuration": "8.0.1",
+          "Microsoft.Extensions.ObjectPool": "8.0.17",
+          "Microsoft.Extensions.Telemetry.Abstractions": "9.6.0"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Telemetry.dll": {
+            "assemblyVersion": "9.6.0.0",
+            "fileVersion": "9.600.25.31002"
+          }
+        }
+      },
+      "Microsoft.Extensions.Telemetry.Abstractions/9.6.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Compliance.Abstractions": "9.6.0",
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.ObjectPool": "8.0.17",
+          "Microsoft.Extensions.Options": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Telemetry.Abstractions.dll": {
+            "assemblyVersion": "9.6.0.0",
+            "fileVersion": "9.600.25.31002"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.Abstractions/7.1.2": {
+        "runtime": {
+          "lib/net8.0/Microsoft.IdentityModel.Abstractions.dll": {
+            "assemblyVersion": "7.1.2.0",
+            "fileVersion": "7.1.2.41121"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.JsonWebTokens/7.1.2": {
+        "dependencies": {
+          "Microsoft.IdentityModel.Tokens": "7.1.2"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.IdentityModel.JsonWebTokens.dll": {
+            "assemblyVersion": "7.1.2.0",
+            "fileVersion": "7.1.2.41121"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.Logging/7.1.2": {
+        "dependencies": {
+          "Microsoft.IdentityModel.Abstractions": "7.1.2"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.IdentityModel.Logging.dll": {
+            "assemblyVersion": "7.1.2.0",
+            "fileVersion": "7.1.2.41121"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.Protocols/7.1.2": {
+        "dependencies": {
+          "Microsoft.IdentityModel.Logging": "7.1.2",
+          "Microsoft.IdentityModel.Tokens": "7.1.2"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.IdentityModel.Protocols.dll": {
+            "assemblyVersion": "7.1.2.0",
+            "fileVersion": "7.1.2.41121"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.Protocols.OpenIdConnect/7.1.2": {
+        "dependencies": {
+          "Microsoft.IdentityModel.Protocols": "7.1.2",
+          "System.IdentityModel.Tokens.Jwt": "7.1.2"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll": {
+            "assemblyVersion": "7.1.2.0",
+            "fileVersion": "7.1.2.41121"
+          }
+        }
+      },
+      "Microsoft.IdentityModel.Tokens/7.1.2": {
+        "dependencies": {
+          "Microsoft.IdentityModel.Logging": "7.1.2"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.IdentityModel.Tokens.dll": {
+            "assemblyVersion": "7.1.2.0",
+            "fileVersion": "7.1.2.41121"
+          }
+        }
+      },
+      "Microsoft.IO.RecyclableMemoryStream/3.0.1": {
+        "runtime": {
+          "lib/net6.0/Microsoft.IO.RecyclableMemoryStream.dll": {
+            "assemblyVersion": "3.0.1.0",
+            "fileVersion": "3.0.1.0"
+          }
+        }
+      },
+      "Microsoft.JSInterop/8.0.18": {
+        "runtime": {
+          "lib/net8.0/Microsoft.JSInterop.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1825.31706"
+          }
+        }
+      },
+      "Microsoft.JSInterop.WebAssembly/8.0.5": {
+        "dependencies": {
+          "Microsoft.JSInterop": "8.0.18"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.JSInterop.WebAssembly.dll": {
+            "assemblyVersion": "8.0.5.0",
+            "fileVersion": "8.0.524.22404"
+          }
+        }
+      },
+      "Microsoft.Net.Http.Headers/8.0.18": {
+        "dependencies": {
+          "Microsoft.Extensions.Primitives": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Net.Http.Headers.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1825.31706"
+          }
+        }
+      },
+      "Microsoft.NETCore.Platforms/1.1.0": {},
+      "Microsoft.NETCore.Targets/1.1.0": {},
+      "MudBlazor/8.11.0": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Components": "8.0.18",
+          "Microsoft.AspNetCore.Components.Web": "8.0.18",
+          "Microsoft.Extensions.Localization": "8.0.12"
+        },
+        "runtime": {
+          "lib/net8.0/MudBlazor.dll": {
+            "assemblyVersion": "8.11.0.0",
+            "fileVersion": "8.11.0.0"
+          }
+        }
+      },
+      "Namotion.Reflection/3.4.2": {
+        "runtime": {
+          "lib/net8.0/Namotion.Reflection.dll": {
+            "assemblyVersion": "3.4.2.0",
+            "fileVersion": "3.4.2.0"
+          }
+        }
+      },
+      "Newtonsoft.Json/13.0.3": {
+        "runtime": {
+          "lib/net6.0/Newtonsoft.Json.dll": {
+            "assemblyVersion": "13.0.0.0",
+            "fileVersion": "13.0.3.27908"
+          }
+        }
+      },
+      "NJsonSchema/11.3.2": {
+        "dependencies": {
+          "NJsonSchema.Annotations": "11.3.2",
+          "Namotion.Reflection": "3.4.2",
+          "Newtonsoft.Json": "13.0.3"
+        },
+        "runtime": {
+          "lib/net8.0/NJsonSchema.dll": {
+            "assemblyVersion": "11.3.2.0",
+            "fileVersion": "11.3.2.0"
+          }
+        }
+      },
+      "NJsonSchema.Annotations/11.3.2": {
+        "runtime": {
+          "lib/netstandard2.0/NJsonSchema.Annotations.dll": {
+            "assemblyVersion": "11.3.2.0",
+            "fileVersion": "11.3.2.0"
+          }
+        }
+      },
+      "NJsonSchema.NewtonsoftJson/11.3.2": {
+        "dependencies": {
+          "NJsonSchema": "11.3.2",
+          "Newtonsoft.Json": "13.0.3"
+        },
+        "runtime": {
+          "lib/net8.0/NJsonSchema.NewtonsoftJson.dll": {
+            "assemblyVersion": "11.3.2.0",
+            "fileVersion": "11.3.2.0"
+          }
+        }
+      },
+      "NJsonSchema.Yaml/11.3.2": {
+        "dependencies": {
+          "NJsonSchema": "11.3.2",
+          "YamlDotNet": "16.3.0"
+        },
+        "runtime": {
+          "lib/net8.0/NJsonSchema.Yaml.dll": {
+            "assemblyVersion": "11.3.2.0",
+            "fileVersion": "11.3.2.0"
+          }
+        }
+      },
+      "NSwag.Annotations/14.4.0": {
+        "runtime": {
+          "lib/netstandard2.0/NSwag.Annotations.dll": {
+            "assemblyVersion": "14.4.0.0",
+            "fileVersion": "14.4.0.0"
+          }
+        }
+      },
+      "NSwag.AspNetCore/14.4.0": {
+        "dependencies": {
+          "Microsoft.Extensions.ApiDescription.Server": "8.0.14",
+          "Microsoft.Extensions.FileProviders.Embedded": "8.0.0",
+          "NSwag.Annotations": "14.4.0",
+          "NSwag.Core": "14.4.0",
+          "NSwag.Core.Yaml": "14.4.0",
+          "NSwag.Generation": "14.4.0",
+          "NSwag.Generation.AspNetCore": "14.4.0"
+        },
+        "runtime": {
+          "lib/net8.0/NSwag.AspNetCore.dll": {
+            "assemblyVersion": "14.4.0.0",
+            "fileVersion": "14.4.0.0"
+          }
+        }
+      },
+      "NSwag.Core/14.4.0": {
+        "dependencies": {
+          "NJsonSchema": "11.3.2"
+        },
+        "runtime": {
+          "lib/net8.0/NSwag.Core.dll": {
+            "assemblyVersion": "14.4.0.0",
+            "fileVersion": "14.4.0.0"
+          }
+        }
+      },
+      "NSwag.Core.Yaml/14.4.0": {
+        "dependencies": {
+          "NJsonSchema.Yaml": "11.3.2",
+          "NSwag.Core": "14.4.0"
+        },
+        "runtime": {
+          "lib/net8.0/NSwag.Core.Yaml.dll": {
+            "assemblyVersion": "14.4.0.0",
+            "fileVersion": "14.4.0.0"
+          }
+        }
+      },
+      "NSwag.Generation/14.4.0": {
+        "dependencies": {
+          "NJsonSchema.NewtonsoftJson": "11.3.2",
+          "NSwag.Core": "14.4.0"
+        },
+        "runtime": {
+          "lib/net8.0/NSwag.Generation.dll": {
+            "assemblyVersion": "14.4.0.0",
+            "fileVersion": "14.4.0.0"
+          }
+        }
+      },
+      "NSwag.Generation.AspNetCore/14.4.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "NSwag.Generation": "14.4.0"
+        },
+        "runtime": {
+          "lib/net8.0/NSwag.Generation.AspNetCore.dll": {
+            "assemblyVersion": "14.4.0.0",
+            "fileVersion": "14.4.0.0"
+          }
+        }
+      },
+      "Open.Linq.AsyncExtensions/1.2.0": {
+        "runtime": {
+          "lib/netstandard2.0/Open.Linq.AsyncExtensions.dll": {
+            "assemblyVersion": "1.2.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "Parlot/1.3.5": {
+        "runtime": {
+          "lib/net8.0/Parlot.dll": {
+            "assemblyVersion": "1.3.5.0",
+            "fileVersion": "1.3.5.0"
+          }
+        }
+      },
+      "Polly/8.6.0": {
+        "dependencies": {
+          "Polly.Core": "8.6.0"
+        },
+        "runtime": {
+          "lib/net6.0/Polly.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.6.0.4711"
+          }
+        }
+      },
+      "Polly.Core/8.6.0": {
+        "runtime": {
+          "lib/net8.0/Polly.Core.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.6.0.4711"
+          }
+        }
+      },
+      "Polly.Extensions/8.6.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Logging.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Options": "9.0.7",
+          "Polly.Core": "8.6.0"
+        },
+        "runtime": {
+          "lib/net8.0/Polly.Extensions.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.6.0.4711"
+          }
+        }
+      },
+      "Polly.Extensions.Http/3.0.0": {
+        "dependencies": {
+          "Polly": "8.6.0"
+        },
+        "runtime": {
+          "lib/netstandard2.0/Polly.Extensions.Http.dll": {
+            "assemblyVersion": "3.0.0.0",
+            "fileVersion": "3.0.0.0"
+          }
+        }
+      },
+      "Polly.RateLimiting/8.4.2": {
+        "dependencies": {
+          "Polly.Core": "8.6.0",
+          "System.Threading.RateLimiting": "8.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/Polly.RateLimiting.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.4.2.3950"
+          }
+        }
+      },
+      "Radzen.Blazor/7.1.7": {
+        "dependencies": {
+          "Microsoft.AspNetCore.Components": "8.0.18",
+          "Microsoft.AspNetCore.Components.Web": "8.0.18"
+        },
+        "runtime": {
+          "lib/net8.0/Radzen.Blazor.dll": {
+            "assemblyVersion": "7.1.7.0",
+            "fileVersion": "7.1.7.0"
+          }
+        }
+      },
+      "Refit/8.0.0": {
+        "runtime": {
+          "lib/net8.0/Refit.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.0.1"
+          }
+        }
+      },
+      "Refit.HttpClientFactory/8.0.0": {
+        "dependencies": {
+          "Microsoft.Extensions.Http": "9.0.7",
+          "Refit": "8.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/Refit.HttpClientFactory.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.0.1"
+          }
+        }
+      },
+      "Scrutor/6.1.0": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "9.0.8",
+          "Microsoft.Extensions.DependencyModel": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/Scrutor.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.0.0.0"
+          }
+        }
+      },
+      "ShortGuid/2.0.1": {
+        "runtime": {
+          "lib/netstandard2.0/DEDrake.ShortGuid.dll": {
+            "assemblyVersion": "2.0.1.0",
+            "fileVersion": "2.0.1.0"
+          }
+        }
+      },
+      "Snappier/1.1.6": {
+        "runtime": {
+          "lib/net8.0/Snappier.dll": {
+            "assemblyVersion": "1.1.6.0",
+            "fileVersion": "1.1.6.0"
+          }
+        }
+      },
+      "SQLitePCLRaw.bundle_e_sqlite3/2.1.10": {
+        "dependencies": {
+          "SQLitePCLRaw.lib.e_sqlite3": "2.1.10",
+          "SQLitePCLRaw.provider.e_sqlite3": "2.1.10"
+        },
+        "runtime": {
+          "lib/netstandard2.0/SQLitePCLRaw.batteries_v2.dll": {
+            "assemblyVersion": "2.1.10.2445",
+            "fileVersion": "2.1.10.2445"
+          }
+        }
+      },
+      "SQLitePCLRaw.core/2.1.10": {
+        "dependencies": {
+          "System.Memory": "4.5.3"
+        },
+        "runtime": {
+          "lib/netstandard2.0/SQLitePCLRaw.core.dll": {
+            "assemblyVersion": "2.1.10.2445",
+            "fileVersion": "2.1.10.2445"
+          }
+        }
+      },
+      "SQLitePCLRaw.lib.e_sqlite3/2.1.10": {
+        "runtimeTargets": {
+          "runtimes/browser-wasm/nativeassets/net8.0/e_sqlite3.a": {
+            "rid": "browser-wasm",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-arm/native/libe_sqlite3.so": {
+            "rid": "linux-arm",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-arm64/native/libe_sqlite3.so": {
+            "rid": "linux-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-armel/native/libe_sqlite3.so": {
+            "rid": "linux-armel",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-mips64/native/libe_sqlite3.so": {
+            "rid": "linux-mips64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-musl-arm/native/libe_sqlite3.so": {
+            "rid": "linux-musl-arm",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-musl-arm64/native/libe_sqlite3.so": {
+            "rid": "linux-musl-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-musl-s390x/native/libe_sqlite3.so": {
+            "rid": "linux-musl-s390x",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-musl-x64/native/libe_sqlite3.so": {
+            "rid": "linux-musl-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-ppc64le/native/libe_sqlite3.so": {
+            "rid": "linux-ppc64le",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-s390x/native/libe_sqlite3.so": {
+            "rid": "linux-s390x",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-x64/native/libe_sqlite3.so": {
+            "rid": "linux-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-x86/native/libe_sqlite3.so": {
+            "rid": "linux-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/maccatalyst-arm64/native/libe_sqlite3.dylib": {
+            "rid": "maccatalyst-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/maccatalyst-x64/native/libe_sqlite3.dylib": {
+            "rid": "maccatalyst-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/osx-arm64/native/libe_sqlite3.dylib": {
+            "rid": "osx-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/osx-x64/native/libe_sqlite3.dylib": {
+            "rid": "osx-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-arm/native/e_sqlite3.dll": {
+            "rid": "win-arm",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-arm64/native/e_sqlite3.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/e_sqlite3.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/e_sqlite3.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "SQLitePCLRaw.provider.e_sqlite3/2.1.10": {
+        "dependencies": {
+          "SQLitePCLRaw.core": "2.1.10"
+        },
+        "runtime": {
+          "lib/net6.0/SQLitePCLRaw.provider.e_sqlite3.dll": {
+            "assemblyVersion": "2.1.10.2445",
+            "fileVersion": "2.1.10.2445"
+          }
+        }
+      },
+      "System.Collections.Immutable/9.0.0": {
+        "runtime": {
+          "lib/net8.0/System.Collections.Immutable.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.24.52809"
+          }
+        }
+      },
+      "System.CommandLine/2.0.0-beta4.22272.1": {
+        "runtime": {
+          "lib/net6.0/System.CommandLine.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.0.22.27201"
+          }
+        },
+        "resources": {
+          "lib/net6.0/cs/System.CommandLine.resources.dll": {
+            "locale": "cs"
+          },
+          "lib/net6.0/de/System.CommandLine.resources.dll": {
+            "locale": "de"
+          },
+          "lib/net6.0/es/System.CommandLine.resources.dll": {
+            "locale": "es"
+          },
+          "lib/net6.0/fr/System.CommandLine.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/net6.0/it/System.CommandLine.resources.dll": {
+            "locale": "it"
+          },
+          "lib/net6.0/ja/System.CommandLine.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/net6.0/ko/System.CommandLine.resources.dll": {
+            "locale": "ko"
+          },
+          "lib/net6.0/pl/System.CommandLine.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/net6.0/pt-BR/System.CommandLine.resources.dll": {
+            "locale": "pt-BR"
+          },
+          "lib/net6.0/ru/System.CommandLine.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/net6.0/tr/System.CommandLine.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/net6.0/zh-Hans/System.CommandLine.resources.dll": {
+            "locale": "zh-Hans"
+          },
+          "lib/net6.0/zh-Hant/System.CommandLine.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "System.Diagnostics.DiagnosticSource/9.0.7": {
+        "runtime": {
+          "lib/net8.0/System.Diagnostics.DiagnosticSource.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.725.31616"
+          }
+        }
+      },
+      "System.IdentityModel.Tokens.Jwt/7.1.2": {
+        "dependencies": {
+          "Microsoft.IdentityModel.JsonWebTokens": "7.1.2",
+          "Microsoft.IdentityModel.Tokens": "7.1.2"
+        },
+        "runtime": {
+          "lib/net8.0/System.IdentityModel.Tokens.Jwt.dll": {
+            "assemblyVersion": "7.1.2.0",
+            "fileVersion": "7.1.2.41121"
+          }
+        }
+      },
+      "System.IO.Pipelines/9.0.7": {
+        "runtime": {
+          "lib/net8.0/System.IO.Pipelines.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.725.31616"
+          }
+        }
+      },
+      "System.Linq.Async/6.0.1": {
+        "dependencies": {
+          "Microsoft.Bcl.AsyncInterfaces": "6.0.0"
+        },
+        "runtime": {
+          "lib/net6.0/System.Linq.Async.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.0.1.35981"
+          }
+        }
+      },
+      "System.Linq.Dynamic.Core/1.6.5": {
+        "runtime": {
+          "lib/net8.0/System.Linq.Dynamic.Core.dll": {
+            "assemblyVersion": "1.6.5.0",
+            "fileVersion": "1.6.5.0"
+          }
+        }
+      },
+      "System.Memory/4.5.3": {},
+      "System.Reflection.Metadata/9.0.0": {
+        "dependencies": {
+          "System.Collections.Immutable": "9.0.0"
+        },
+        "runtime": {
+          "lib/net8.0/System.Reflection.Metadata.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.24.52809"
+          }
+        }
+      },
+      "System.Runtime/4.3.0": {
+        "dependencies": {
+          "Microsoft.NETCore.Platforms": "1.1.0",
+          "Microsoft.NETCore.Targets": "1.1.0"
+        }
+      },
+      "System.Text.Encodings.Web/9.0.7": {
+        "runtime": {
+          "lib/net8.0/System.Text.Encodings.Web.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.725.31616"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/browser/lib/net8.0/System.Text.Encodings.Web.dll": {
+            "rid": "browser",
+            "assetType": "runtime",
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.725.31616"
+          }
+        }
+      },
+      "System.Text.Json/9.0.7": {
+        "dependencies": {
+          "System.IO.Pipelines": "9.0.7",
+          "System.Text.Encodings.Web": "9.0.7"
+        },
+        "runtime": {
+          "lib/net8.0/System.Text.Json.dll": {
+            "assemblyVersion": "9.0.0.0",
+            "fileVersion": "9.0.725.31616"
+          }
+        }
+      },
+      "System.Threading.Channels/8.0.0": {},
+      "System.Threading.RateLimiting/8.0.0": {},
+      "System.Threading.Thread/4.3.0": {
+        "dependencies": {
+          "System.Runtime": "4.3.0"
+        }
+      },
+      "TestableIO.System.IO.Abstractions/21.0.22": {
+        "runtime": {
+          "lib/net8.0/TestableIO.System.IO.Abstractions.dll": {
+            "assemblyVersion": "21.0.0.0",
+            "fileVersion": "21.0.22.62509"
+          }
+        }
+      },
+      "TestableIO.System.IO.Abstractions.Wrappers/21.0.22": {
+        "dependencies": {
+          "TestableIO.System.IO.Abstractions": "21.0.22"
+        },
+        "runtime": {
+          "lib/net8.0/TestableIO.System.IO.Abstractions.Wrappers.dll": {
+            "assemblyVersion": "21.0.0.0",
+            "fileVersion": "21.0.22.62509"
+          }
+        }
+      },
+      "ThrottleDebounce/2.0.1": {
+        "runtime": {
+          "lib/netstandard2.0/ThrottleDebounce.dll": {
+            "assemblyVersion": "2.0.1.0",
+            "fileVersion": "2.0.1.0"
+          }
+        }
+      },
+      "TimeZoneConverter/7.0.0": {
+        "runtime": {
+          "lib/net8.0/TimeZoneConverter.dll": {
+            "assemblyVersion": "7.0.0.0",
+            "fileVersion": "7.0.0.0"
+          }
+        }
+      },
+      "WebhooksCore/0.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.Hosting.Abstractions": "9.0.7",
+          "Microsoft.Extensions.Http": "9.0.7",
+          "Microsoft.Extensions.Http.Polly": "9.0.7",
+          "Microsoft.Extensions.Logging": "9.0.7",
+          "WebhooksCore.Shared": "0.0.1"
+        },
+        "runtime": {
+          "lib/net8.0/WebhooksCore.dll": {
+            "assemblyVersion": "0.0.1.0",
+            "fileVersion": "0.0.1.0"
+          }
+        }
+      },
+      "WebhooksCore.Shared/0.0.1": {
+        "runtime": {
+          "lib/net8.0/WebhooksCore.Shared.dll": {
+            "assemblyVersion": "0.0.1.0",
+            "fileVersion": "0.0.1.0"
+          }
+        }
+      },
+      "YamlDotNet/16.3.0": {
+        "runtime": {
+          "lib/net8.0/YamlDotNet.dll": {
+            "assemblyVersion": "16.0.0.0",
+            "fileVersion": "16.3.0.0"
+          }
+        }
+      },
+      "ZstdSharp.Port/0.8.1": {
+        "runtime": {
+          "lib/net8.0/ZstdSharp.dll": {
+            "assemblyVersion": "0.8.1.0",
+            "fileVersion": "0.8.1.0"
+          }
+        }
+      },
+      "ZXing.Net/0.16.9": {
+        "runtime": {
+          "lib/net7.0/zxing.dll": {
+            "assemblyVersion": "0.16.9.0",
+            "fileVersion": "0.16.9.0"
+          }
+        }
+      },
+      "ElsaStudio/1.0.0": {
+        "dependencies": {
+          "Elsa.Api.Client": "3.5.0",
+          "Elsa.Studio": "3.5.0",
+          "Elsa.Studio.Core.BlazorWasm": "3.5.0",
+          "Elsa.Studio.Login.BlazorWasm": "3.5.0",
+          "Microsoft.AspNetCore.Components.WebAssembly": "8.0.5"
+        },
+        "runtime": {
+          "ElsaStudio.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ElsaServer/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Acornima/1.1.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+ul3wnGmz+e845O8pKzA4NVuRiYvPXlVn+5vgQTN7zmBi/VAgV6aAyBtjBkv1tLKUUFCZS6cPJtRPLOQ1D9XHw==",
+      "path": "acornima/1.1.1",
+      "hashPath": "acornima.1.1.1.nupkg.sha512"
+    },
+    "Antlr4.Runtime.Standard/4.13.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Da5+i4kFHUseJRZGcBG5fmZGpA/Ns180ibrQMxgZzjpQOnENVvSL5gi5HZ8Ncz8/AR2WsKbOg2lMBzjz0HUQcA==",
+      "path": "antlr4.runtime.standard/4.13.1",
+      "hashPath": "antlr4.runtime.standard.4.13.1.nupkg.sha512"
+    },
+    "AspNetCore.Authentication.ApiKey/9.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-bvQc1iVs3RJZY+BEzId90Dv5R4pFVCyDscYoYIwkbpKRWPR5CCKgAjICsrS6pV8jfZOKNaJRyCLtGGn35adO2Q==",
+      "path": "aspnetcore.authentication.apikey/9.0.0",
+      "hashPath": "aspnetcore.authentication.apikey.9.0.0.nupkg.sha512"
+    },
+    "Blazored.FluentValidation/2.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-lBSHW7faCJqwn7KtZt6vqHSiyGvTL5McpS4sQUW3RLu2R5eMmf4oolFeufZfcAB8TV8iI+/PYouz7sn773E8Og==",
+      "path": "blazored.fluentvalidation/2.2.0",
+      "hashPath": "blazored.fluentvalidation.2.2.0.nupkg.sha512"
+    },
+    "Blazored.LocalStorage/4.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-6nZuJwA7zNIKx83IsObiHXZb09ponJOpCClU3en+hI8ZFvrOKXeOw+H7TegQZQrvdR1n9fkrVkEBQZg8vx6ZTw==",
+      "path": "blazored.localstorage/4.5.0",
+      "hashPath": "blazored.localstorage.4.5.0.nupkg.sha512"
+    },
+    "BlazorMonaco/3.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ywtUCZMfmaNBadhQbZEGPerdptHUcyVbPB2Ug1HTNzarJlMCJFSBRvQZefS383h/vDhFgHUrR7/pE6scIc6lJg==",
+      "path": "blazormonaco/3.3.0",
+      "hashPath": "blazormonaco.3.3.0.nupkg.sha512"
+    },
+    "BuildBundlerMinifier/3.2.449": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-uA9sYDy4VepL3xwzBTLcP2LyuVYMt0ZIT3gaSiXvGoX15Ob+rOP+hGydhevlSVd+rFo+Y+VQFEHDuWU8HBW+XA==",
+      "path": "buildbundlerminifier/3.2.449",
+      "hashPath": "buildbundlerminifier.3.2.449.nupkg.sha512"
+    },
+    "CodeBeam.MudBlazor.Extensions/8.2.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-IaQoIcREfkHq8VUxFDZQrK69blNw+0FwTjC8JGHhhSGugJZ3UFOjhpYYAhiU/1Eue3PXySLXzJFXzsD/hIArVw==",
+      "path": "codebeam.mudblazor.extensions/8.2.4",
+      "hashPath": "codebeam.mudblazor.extensions.8.2.4.nupkg.sha512"
+    },
+    "Cronos/0.11.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ovNrFIuKTbeNYx+1Tne8DkY/nJ+bRoS0/bTrCBzeAuMvLbX2nJprwcdRqZIwwLRsaghqBU932QvJ6mryTycc/A==",
+      "path": "cronos/0.11.0",
+      "hashPath": "cronos.0.11.0.nupkg.sha512"
+    },
+    "CsvHelper/33.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-fev4lynklAU2A9GVMLtwarkwaanjSYB4wUqO2nOJX5hnzObORzUqVLe+bDYCUyIIRQM4o5Bsq3CcyJR89iMmEQ==",
+      "path": "csvhelper/33.0.1",
+      "hashPath": "csvhelper.33.0.1.nupkg.sha512"
+    },
+    "DistributedLock.Core/1.0.8": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-LAOsY8WxX8JU/n3lfXFz+f2pfnv0+4bHkCrOO3bwa28u9HrS3DlxSG6jf+u76SqesKs+KehZi0CndkfaUXBKvg==",
+      "path": "distributedlock.core/1.0.8",
+      "hashPath": "distributedlock.core.1.0.8.nupkg.sha512"
+    },
+    "DistributedLock.FileSystem/1.0.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Q88LTgHXzcQq9ATa6SZSqAE+VFyIapNGFs+XG7nHx+SpzUf1ACnZ8iyz6fAT/ojH+OLNnWwF3kCYh83s+vnCbA==",
+      "path": "distributedlock.filesystem/1.0.3",
+      "hashPath": "distributedlock.filesystem.1.0.3.nupkg.sha512"
+    },
+    "Elsa/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-fMxBUSbsZGuZVCDTgdx8EaJabwx6R74msSFqhVqDRTUWHJuhtztO/uavhJ0XlwG5ZfCxg9EREqJZOhPqDw6wLQ==",
+      "path": "elsa/3.5.0",
+      "hashPath": "elsa.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Alterations/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Ewsj7f3ns3nHBR1EEzDbQmAGxbYQctioS7M5NrPCsjcbimN7N7twDk/bgegLGOnFAy5UL9BIVOKU4NuQMfzBcA==",
+      "path": "elsa.alterations/3.5.0",
+      "hashPath": "elsa.alterations.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Alterations.Core/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-WihCqpZ74H3CHQaNmpTa4sLitMtjyFDl6ZSqrrwgzHaRDnj3Exdq2Zlj5ooGzPrOm8EhbDMIlSAGr9Sa4YjQJw==",
+      "path": "elsa.alterations.core/3.5.0",
+      "hashPath": "elsa.alterations.core.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Api.Client/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-a+5+6tfCPhPIutbZiJYsf6dzdf8oSZKNvzHvavmIqzx7QBEP8v6l00LzPW9LhvvKZQ0XXkjYK9OSaWDJcbuVaw==",
+      "path": "elsa.api.client/3.5.0",
+      "hashPath": "elsa.api.client.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Api.Common/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-LAu4zxi8M6/WVTYvI6n6QaVVXb29KxPIsUoVBue/VpNEJ6AMOBOxbv/u/JbnE9dAFRJ5SxapHW+JnnfPPiD27Q==",
+      "path": "elsa.api.common/3.5.0",
+      "hashPath": "elsa.api.common.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Caching/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-i3tdgMMLBGBb1aTx54eJBYKo/Eh5+QVaarJsCnUlNe/LF0G68jQWSRe2UWgEKzdyqnBqcC68OFpEnmMmR3DwMw==",
+      "path": "elsa.caching/3.5.0",
+      "hashPath": "elsa.caching.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Common/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-eeisVDEdoLa5qE/m+KahvSOuVAQUElaM/hknzJPGkwDadbTjpddQaRuuLblb2V+/oTU2ymJfw+rPTyEcZBGm7w==",
+      "path": "elsa.common/3.5.0",
+      "hashPath": "elsa.common.3.5.0.nupkg.sha512"
+    },
+    "Elsa.CSharp/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-e3izwuPEWxo9BoL1aq+Rc9NgCcx5lgGx98VlUhISVZP/apf41rsnYkdo39KnQo/aNKZcyn0ZF6+cb+6ugdhPpA==",
+      "path": "elsa.csharp/3.5.0",
+      "hashPath": "elsa.csharp.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Dsl/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-huN0hEU3lMUbkYbcR4AEcYnJ8BNciTfe4q/cXJnv74QHaRMStSCHPybHMsJGXjwKT5zT9hPkB+Gq+qMT3eEiBQ==",
+      "path": "elsa.dsl/3.5.0",
+      "hashPath": "elsa.dsl.3.5.0.nupkg.sha512"
+    },
+    "Elsa.EntityFrameworkCore/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-wQ1xWPmbrkOzRWlQxapeBHWQJ/g11QwAo2biRYaUA+1KXlOU3tjfs8x0C7wNU0YYlmUQuEMx/vGNyhOz4mGHmw==",
+      "path": "elsa.entityframeworkcore/3.5.0",
+      "hashPath": "elsa.entityframeworkcore.3.5.0.nupkg.sha512"
+    },
+    "Elsa.EntityFrameworkCore.Common/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-kpbKZjaSNUghRQcqvTkDywkOsCBuaxeTmfvCbBnK5tOVmVsZ3pb7kae+OONOeHr7o8nnoWEpwYKX7cudJqNoEA==",
+      "path": "elsa.entityframeworkcore.common/3.5.0",
+      "hashPath": "elsa.entityframeworkcore.common.3.5.0.nupkg.sha512"
+    },
+    "Elsa.EntityFrameworkCore.Sqlite/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Q9mx8EsFt9TijgE8Ac7WSTtb+eP7xEQh0JEb4gDpsbcLIoR28bqGWHjibVg3C1kjGYY1FT51JJTwDWuvFaANkA==",
+      "path": "elsa.entityframeworkcore.sqlite/3.5.0",
+      "hashPath": "elsa.entityframeworkcore.sqlite.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Expressions/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-tZ9nJw7SHX2cg52CzHXtdctsrnLoA63XB2MBVZWBvMKq8BkLlfbje65wdiUNL0/O8/YKbwNLPiJkRVNU336Dxg==",
+      "path": "elsa.expressions/3.5.0",
+      "hashPath": "elsa.expressions.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Features/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-/riS0rShHhEm7i9ci0A6wVhFz1fiSDtHStxYJDiP1yYD2x7RFFxRWH2gTmvnbRb+WC+16zt+OwKXb4k1/5ApqA==",
+      "path": "elsa.features/3.5.0",
+      "hashPath": "elsa.features.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Http/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-M0/pRD9XnSbTlnjSmy2gQe4t639H/NSp9csBiXBX7uU3eqVzzOv3/npQeH+vLZmLwbQpC4+k/VYl+uNWAOw7zw==",
+      "path": "elsa.http/3.5.0",
+      "hashPath": "elsa.http.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Identity/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-mhIcL4WuejPDBofjRtszl4RmIkWwljZRLfdITosPwPaNNQUSR7ulIJqaN1nKV4Plbi/UAgjyFKyPkVLyXaqpMg==",
+      "path": "elsa.identity/3.5.0",
+      "hashPath": "elsa.identity.3.5.0.nupkg.sha512"
+    },
+    "Elsa.JavaScript/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-4Ol4u2kVQy8cFoqAJVzBW8jiWlioostTfqfMKTzrg8JGf9eJbCzWh8vav4COiHJ4AO2X+6GFu8W6difGhTvhwg==",
+      "path": "elsa.javascript/3.5.0",
+      "hashPath": "elsa.javascript.3.5.0.nupkg.sha512"
+    },
+    "Elsa.KeyValues/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-g4ChHmbQ14EGqSuxl4iLkqGcLSxsdeZhyNP84v1EWcy7xi+B7g3gOn5Plpf3e/R4Q0Qd+xwHzL5bSvNezW/oQw==",
+      "path": "elsa.keyvalues/3.5.0",
+      "hashPath": "elsa.keyvalues.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Labels/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Kwy+wQuv/CngHbg5tF35sxGsrYsxUD5HznYxNNeS+4Wn0GUXhXnL8oUnhM8hLASw9wTHS31qzjXTuC/p1kz7CQ==",
+      "path": "elsa.labels/3.5.0",
+      "hashPath": "elsa.labels.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Liquid/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-9p9u2FWezUPTtcAVJ9Lq+hdlPRnSeZItaJEns8v0Xp5bX6psZYLZF9OLyDxsQf8vuF6xMlc2OWpUJ9WMX66Mkw==",
+      "path": "elsa.liquid/3.5.0",
+      "hashPath": "elsa.liquid.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Mediator/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-BBfPC26CZpSNQAmCcjVRKiUr2jzRIbVrZ87MqsdnMV0NXs03b5XWZu4p8E3TLHzmTe4bftb8HlhahwsZhHxNFQ==",
+      "path": "elsa.mediator/3.5.0",
+      "hashPath": "elsa.mediator.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Resilience/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-qF+sO4YutUj6bG9kv85OZITGioM8lCqkMjB1K5o6r4g6HvTYqn3bCBQ1+3YAxd2jF4OSfQPcWliY8uFSuLhh4A==",
+      "path": "elsa.resilience/3.5.0",
+      "hashPath": "elsa.resilience.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Resilience.Core/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-RSPQdj81vd/Kw9QNJPq3UxwRPnQHddhiYc3s4E6DnywW9HC8fSYwhpvLY6j2EDu/DI3weVsj1Rb09CQ0sPkJpg==",
+      "path": "elsa.resilience.core/3.5.0",
+      "hashPath": "elsa.resilience.core.3.5.0.nupkg.sha512"
+    },
+    "Elsa.SasTokens/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-pUGRkAs/WhXznt/Fpc/IyH8k1ChjQWKvzDmK/QxiB2d34RhxFnwALF8bkFRGeAx5CvZRI0WTrXYYqG1Au288fw==",
+      "path": "elsa.sastokens/3.5.0",
+      "hashPath": "elsa.sastokens.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Scheduling/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5v7NOqaXPDKoh05zi0SaAx9g28EC7v5jGZ6fe99JxlO/etRsgDupqvHk+FnZXARIPqMNVC5MFlKzFNKVpEweFw==",
+      "path": "elsa.scheduling/3.5.0",
+      "hashPath": "elsa.scheduling.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Studio/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-YCV0p/JK9pwHCG3NW2yHMaBICy419y9EbJC3q02jXD9ZQfBy9NEygXqTxm4lgnALh5asBNvzr0KBdrExK43V+Q==",
+      "path": "elsa.studio/3.5.0",
+      "hashPath": "elsa.studio.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Studio.ActivityPortProviders/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-YDk5DtmHGP+fvTTJR+WVjnfuEdW8mbjDzbuIRxAKITc+XOVbK3kNBmT2cOxMHgNact7zYHBeEUqmatsUvAJHjw==",
+      "path": "elsa.studio.activityportproviders/3.5.0",
+      "hashPath": "elsa.studio.activityportproviders.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Studio.Core/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-cQHYSUXc9Wv5tGl920s8T0x1ikj6RqFl3m1Zjn9LM0Zk6yzKxQpAu4jUtDeJnhhJcsge22FY2kqhlw84vjXpxg==",
+      "path": "elsa.studio.core/3.5.0",
+      "hashPath": "elsa.studio.core.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Studio.Core.BlazorWasm/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-lSSXU9TZ2XaP2a9f0RNmqXvSruF85g+WrL4gIsRM0YwrU/h/qmp0R6pp49Sj6DyqPuQXJ2grZSypRfuF0AhCcg==",
+      "path": "elsa.studio.core.blazorwasm/3.5.0",
+      "hashPath": "elsa.studio.core.blazorwasm.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Studio.Dashboard/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-rlKjjMtDTBGUG0URpHD3PqFq/COETuu4+3Dq46TsInXugwSQ7f4pxes52Oqd3RJTTeIQrTU8aYB0bvlPsujIXQ==",
+      "path": "elsa.studio.dashboard/3.5.0",
+      "hashPath": "elsa.studio.dashboard.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Studio.DomInterop/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-9my2awWKyEelkjjr+KnEDUBXXOwY/nDpjYJFZxsTbYGlYqD2QIVEWOsFPdACojde1NfutoT8RGo18LzW6yTNIA==",
+      "path": "elsa.studio.dominterop/3.5.0",
+      "hashPath": "elsa.studio.dominterop.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Studio.Login/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-4wHZLYVyz3is6phntfef4H+oVLdbeRFrS2YMGhreqL/aXYIb4ZEX4DKXpDwHpdNvPJbfO/AfGMM3EoHHHLZQDQ==",
+      "path": "elsa.studio.login/3.5.0",
+      "hashPath": "elsa.studio.login.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Studio.Login.BlazorWasm/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-VyZKM/ZpFph4rUMRemo2K3X0wKWmPQDAOyMUwdjqC331l56P/CKBvUjs3OMp/dLOAR+4RzSBYfXYe7s4BbWaxQ==",
+      "path": "elsa.studio.login.blazorwasm/3.5.0",
+      "hashPath": "elsa.studio.login.blazorwasm.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Studio.Shared/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-6f6nfh94oVS18Eqyt6fXpuy98lJNMhsQ1FaY19EQzjvztCtpEaTeea+O+fXMtHMTF6MF61TD8D3W/fZlo7e89g==",
+      "path": "elsa.studio.shared/3.5.0",
+      "hashPath": "elsa.studio.shared.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Studio.Shell/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-o2SjPp1M6k7QDnv5cX5okiO2aJ9J+q+QfUfpZw9F3XMPhfHrzDNxbq/058gm3fwDAxRfI0NCMf7C6+7sbEdKrA==",
+      "path": "elsa.studio.shell/3.5.0",
+      "hashPath": "elsa.studio.shell.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Studio.UIHints/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-VvIuJuWl2j0g09kB0bjsw6Bjqfh8znAXn5r2uvcrU7n0iO3g5nL4C53FxYccAP4YMuvynqfu/wWSNiOIEAz+Ng==",
+      "path": "elsa.studio.uihints/3.5.0",
+      "hashPath": "elsa.studio.uihints.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Studio.Workflows/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-TIcutqHjy5tp9kq32kC99SyLChPAbNaDOCKTUc5IKnS3V6IF62+NYLMpyzs5WAOTEytnfvVqr3oSfvBxd+R5zw==",
+      "path": "elsa.studio.workflows/3.5.0",
+      "hashPath": "elsa.studio.workflows.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Studio.Workflows.Core/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-XrdPXbOI7cBukcF0eABTLSON3YQvSSyT43JopYbBYr0y4SL2dXZVTvn/WbP84si11aKFRZHhyBKLtfxo1s4IeA==",
+      "path": "elsa.studio.workflows.core/3.5.0",
+      "hashPath": "elsa.studio.workflows.core.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Studio.Workflows.Designer/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-pVgcboDTZGvQ18uoK+R+HeeoNWBGGTIjiuRVVHBuVGEPnGfy/lKgQhgXw6vSXF4POXpIydx88bSAk9jhzQ1qlA==",
+      "path": "elsa.studio.workflows.designer/3.5.0",
+      "hashPath": "elsa.studio.workflows.designer.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Tenants/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-tDc6Czz/TssVj65GkOfPPns6mDVy0Hpx0X9LWXMG/08hMumv6/kxZTwiXPWycroqPM9RoY82+OpgnFr3iaL4MA==",
+      "path": "elsa.tenants/3.5.0",
+      "hashPath": "elsa.tenants.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Webhooks/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-wDm7Zi0Vnz3B2p1I30hocTTZPr1cqUmZh/J3DN8XX39wJqG5sN+UQwl9Em238q2vJPUIpBBpdkBnMah6vVxd/A==",
+      "path": "elsa.webhooks/3.5.0",
+      "hashPath": "elsa.webhooks.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Workflows.Api/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-sKkONyGAPdRXpRXOt2thuoB0BotV9PQEdnHMkxktHRtmkplog60e8rlB2fQvEb2/PJzJyCVtJwR+WlW4LFcrXQ==",
+      "path": "elsa.workflows.api/3.5.0",
+      "hashPath": "elsa.workflows.api.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Workflows.Core/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-0AF6XKSfEONzMJqLW/ZiaRGwJRBBIudNvCBhSCXVel2atYPhQBaM65H1C92RD75Aoi3gTUIJYQxRByIrG9qmbw==",
+      "path": "elsa.workflows.core/3.5.0",
+      "hashPath": "elsa.workflows.core.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Workflows.Management/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-jadreDeUPVvve7QbHfb3wsEWKwJ0Q12yWs5QazAn8ADXk1U/OxQVipWw7ODSXEje0fd6rE0VdWA+KzHDhoRh4w==",
+      "path": "elsa.workflows.management/3.5.0",
+      "hashPath": "elsa.workflows.management.3.5.0.nupkg.sha512"
+    },
+    "Elsa.Workflows.Runtime/3.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-MAowsQXmFeSOHs+pn+bFotnpsvFnApS2AtnbMvm1riDsq6d13jJvDf53K7D8PwNgk2FpSxD/lYQEIIsBxz9QMw==",
+      "path": "elsa.workflows.runtime/3.5.0",
+      "hashPath": "elsa.workflows.runtime.3.5.0.nupkg.sha512"
+    },
+    "FastEndpoints/6.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-20nY7VqvSKI6/8m1q1zskd5eWbv8BDwdt8klseCA1UdkmXOZrC/oUhrXQknjEW5enp6uGVH9iy9yvfEJdh1/Aw==",
+      "path": "fastendpoints/6.1.0",
+      "hashPath": "fastendpoints.6.1.0.nupkg.sha512"
+    },
+    "FastEndpoints.Attributes/6.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ZsLRP+AtnoZKzcVG0/YE0FkjEA31tMxeWCqdQbM6fhLmIiH/SYLO6QUPEJsrEUyVsYeIG0sj4WiGgL8LqzTfiA==",
+      "path": "fastendpoints.attributes/6.1.0",
+      "hashPath": "fastendpoints.attributes.6.1.0.nupkg.sha512"
+    },
+    "FastEndpoints.Messaging.Core/6.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-BpgNiV5kuPJpGT+YV1n+Qub1WRd0Q+wRbf+DkTcx6F2aH7lMO350d18odKIsJeC63xlu8JT2JF4GMXKwxn8D2g==",
+      "path": "fastendpoints.messaging.core/6.1.0",
+      "hashPath": "fastendpoints.messaging.core.6.1.0.nupkg.sha512"
+    },
+    "FastEndpoints.Security/6.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-gNpNVIeD0jLleXw6+Un81xdTVL2A1W2uQfMSv8+gq503ALYITYnMhwidLatDLHbQtUKfxma965aR3MNnro9exw==",
+      "path": "fastendpoints.security/6.1.0",
+      "hashPath": "fastendpoints.security.6.1.0.nupkg.sha512"
+    },
+    "FastEndpoints.Swagger/6.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-wqvW46aRpWNA8EXjWEeBVhiQ4Vhii9ab0lq0cHrLpqn24fttFIqQaUJbI/j6gSIDIUacteQfuHVJWBkBPFfRtw==",
+      "path": "fastendpoints.swagger/6.1.0",
+      "hashPath": "fastendpoints.swagger.6.1.0.nupkg.sha512"
+    },
+    "FluentStorage/5.6.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-4iiV0vsR21rJOtVnIsMfrzQ6QLPUnPHhLwvTUtEUFESsf7+lXdSicUix4CszvNPEl3NdGF8mpD93OapDTohidg==",
+      "path": "fluentstorage/5.6.0",
+      "hashPath": "fluentstorage.5.6.0.nupkg.sha512"
+    },
+    "FluentValidation/12.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-8NVLxtMUXynRHJIX3Hn1ACovaqZIJASufXIIFkD0EUbcd5PmMsL1xUD5h548gCezJ5BzlITaR9CAMrGe29aWpA==",
+      "path": "fluentvalidation/12.0.0",
+      "hashPath": "fluentvalidation.12.0.0.nupkg.sha512"
+    },
+    "Fluid.Core/2.24.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-R6O35JPDkqpj3rA7DBoGIzj03xxW5cORRX0kscoA1DnA3F8UnLNbuSVvrPa2CVblh28xMQlgqd0K0aFmwu5TAQ==",
+      "path": "fluid.core/2.24.0",
+      "hashPath": "fluid.core.2.24.0.nupkg.sha512"
+    },
+    "Humanizer.Core/2.14.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-lQKvtaTDOXnoVJ20ibTuSIOf2i0uO0MPbDhd1jm238I+U/2ZnRENj0cktKZhtchBMtCUSRQ5v4xBCUbKNmyVMw==",
+      "path": "humanizer.core/2.14.1",
+      "hashPath": "humanizer.core.2.14.1.nupkg.sha512"
+    },
+    "IronCompress/1.6.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ygrMPrh20nVW8irdGZpMj9rXnz8WPDNN4fpq9JF1pGNL53Jg484OQOwaD4HaF6mxxIjhzKigRUFopjY/GdDfgg==",
+      "path": "ironcompress/1.6.3",
+      "hashPath": "ironcompress.1.6.3.nupkg.sha512"
+    },
+    "Jint/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-7F7QXqgKYSwhVZjK2GoYQyMpyWOk57wTVanSlrrWeXp6lnVI+Jbsrd/RMrUGCLSaFd0Z/QcLySyO5VmlECyFDw==",
+      "path": "jint/4.3.0",
+      "hashPath": "jint.4.3.0.nupkg.sha512"
+    },
+    "LinqKit.Core/1.2.8": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-F/ZGutPdat2u+nevwACsp09fT1z+fazu0UlZGVeAPSaGCdf/PuOv4hAyJ+7zCmqpADQLtmw9jEfJVPmgQy/8Cg==",
+      "path": "linqkit.core/1.2.8",
+      "hashPath": "linqkit.core.1.2.8.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Authentication.JwtBearer/8.0.15": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-41DQAWCOIDS9ZzW6hWCShRiVrBLvz2QqR+i0VhMa4JHuQLNW2axfiWgEbB8jYt8try1ez2Q+z1PfF3vbl+B9gA==",
+      "path": "microsoft.aspnetcore.authentication.jwtbearer/8.0.15",
+      "hashPath": "microsoft.aspnetcore.authentication.jwtbearer.8.0.15.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Authorization/8.0.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ZKCGwaoN0hJoWaE9WpvwsjgVkJNtDTP0Tp8T2/S4sR3KZr0KXdp1ROrAl+xJKBFd4acMQ7c6lU1YF/C6wfC+Cg==",
+      "path": "microsoft.aspnetcore.authorization/8.0.18",
+      "hashPath": "microsoft.aspnetcore.authorization.8.0.18.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Components/8.0.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-HmSsFizBnFRqd5EstlR65LzY8oGsOKsKo3zNmFLgRYND0IESy5Hvb3DPklbqDjZdRDb0B11KlyOHPM8AgEjRJQ==",
+      "path": "microsoft.aspnetcore.components/8.0.18",
+      "hashPath": "microsoft.aspnetcore.components.8.0.18.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Components.Analyzers/8.0.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-dZJloNAzGIKV1oOJcMCsUlb6Be7ZJR7S80NoYifDiri4n7awgP9ZszL7bylIUMIMlHETLofU1HX5OkxBapbzSg==",
+      "path": "microsoft.aspnetcore.components.analyzers/8.0.18",
+      "hashPath": "microsoft.aspnetcore.components.analyzers.8.0.18.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Components.Authorization/8.0.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-PmoNfKwTILLCQl72zmluHMyGELTD/O04LTby9cRm1Mq/2ylFwj3XuDdS+JFRqSyQk2sT6J7n8zOgbcOtmEf1xA==",
+      "path": "microsoft.aspnetcore.components.authorization/8.0.18",
+      "hashPath": "microsoft.aspnetcore.components.authorization.8.0.18.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Components.CustomElements/8.0.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-wxOe7JGFNK4mZ/iih58YII7yPZare8f79z3byZpDZkZZgX9p+Z2tTfXgli/tJZLxEbSlB4NvpOTbeHRt5iRZYw==",
+      "path": "microsoft.aspnetcore.components.customelements/8.0.18",
+      "hashPath": "microsoft.aspnetcore.components.customelements.8.0.18.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Components.Forms/8.0.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-yJsQcwOhDd6neF1pd5YnbIk3N+TKljyog8J4BcnyTXGn7DDSDSoVa6nC3Zy8/yScYCywy+W2kbpcz0ZBy+SVUw==",
+      "path": "microsoft.aspnetcore.components.forms/8.0.18",
+      "hashPath": "microsoft.aspnetcore.components.forms.8.0.18.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Components.Web/8.0.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-gNigEMREsBsX6IOtASVeQs7QR1epXi9CjyRYIsUOtOEvQIAC2lFBXiOepC62uJVFRmfz8tJ+yt00IpLYHdcItw==",
+      "path": "microsoft.aspnetcore.components.web/8.0.18",
+      "hashPath": "microsoft.aspnetcore.components.web.8.0.18.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Components.WebAssembly/8.0.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-HNL/zTlZ/S3kOW3bQMGApSMrmL/VMsbUKlpTWeS/l8EAAv/Ee2rubaPIIuUqiLlK3n0LKHbcWm8+1SxrRsinKg==",
+      "path": "microsoft.aspnetcore.components.webassembly/8.0.5",
+      "hashPath": "microsoft.aspnetcore.components.webassembly.8.0.5.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Components.WebAssembly.Server/7.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Fakt2ZiMSAB4yOiJ1m4nkpbfeSIVo/l/ExcLcIuhgj3BuCn0GXPBZ1wm3jG+2O8luVysVQOJ+rezjIwd3P5WzQ==",
+      "path": "microsoft.aspnetcore.components.webassembly.server/7.0.0",
+      "hashPath": "microsoft.aspnetcore.components.webassembly.server.7.0.0.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Connections.Abstractions/8.0.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-iL8EEvmjrFI1kWgIUqVx4Jm9VNhmWMGrQFFft8wyn1xnFRFefLPVleQ7ZfNt8NTx9SY5gmIFN11uijEt9h+0Ww==",
+      "path": "microsoft.aspnetcore.connections.abstractions/8.0.18",
+      "hashPath": "microsoft.aspnetcore.connections.abstractions.8.0.18.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Http.Connections.Client/8.0.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-JVK810ExsgdbTORlHmRmuz9NW4ubGiaO+RhHlrO5lzPcb2JMyOP2d9QQWEek6A+SBZMSlLZWctHAbuM95duDyg==",
+      "path": "microsoft.aspnetcore.http.connections.client/8.0.18",
+      "hashPath": "microsoft.aspnetcore.http.connections.client.8.0.18.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Http.Connections.Common/8.0.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-t+LR3XjIt4S+qmF5xhQdlasZttIr563eRbZdkgMC5gO5OxCfKAfQKXyZPTVkhm8Koe5Wdqwh5nLF70POXRFfZA==",
+      "path": "microsoft.aspnetcore.http.connections.common/8.0.18",
+      "hashPath": "microsoft.aspnetcore.http.connections.common.8.0.18.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.Metadata/8.0.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-vuTpRfALl6MCvmbJAGy2DhJVh0Ai7k6/seYo5rxdfY/n/WPSzK2sO2fg3LKCU3tAUV/3TPuessU0xhCsDnORWw==",
+      "path": "microsoft.aspnetcore.metadata/8.0.18",
+      "hashPath": "microsoft.aspnetcore.metadata.8.0.18.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.SignalR.Client/8.0.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3V2n27mGWy8R5k8BaSBzO3Q/KZQ5PuaHGFrKh7cUmGaZivASdVTNspc1PaDxwQw8kqIMF8+dTSkGuwqt60zX/Q==",
+      "path": "microsoft.aspnetcore.signalr.client/8.0.18",
+      "hashPath": "microsoft.aspnetcore.signalr.client.8.0.18.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.SignalR.Client.Core/8.0.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-M3/zfB8/KZ5OOYQG8MYxCMp5G4y8UEUdSFBQ+LJ64aYHHT5w/puMSyYhwFH9oJ+ogyVvVHX5rs0/LgE+kMOhaw==",
+      "path": "microsoft.aspnetcore.signalr.client.core/8.0.18",
+      "hashPath": "microsoft.aspnetcore.signalr.client.core.8.0.18.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.SignalR.Common/8.0.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-RzALh+AB58TXcxS1zYtzA5y21wHQRY9ba7kEn/NJZrbfjJe5Mwfc5vVdUFNNPkfFtprvpUHq8fVTE7EPniBgjg==",
+      "path": "microsoft.aspnetcore.signalr.common/8.0.18",
+      "hashPath": "microsoft.aspnetcore.signalr.common.8.0.18.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.SignalR.Protocols.Json/8.0.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-51Faqcla4VPGCBwrWtw7smnTaFYgLZd8agfOtWtPaCGY2KsQCkH8l2YhPlJ2mgVXVuMC+OGNG/ktnuoFjdMbQA==",
+      "path": "microsoft.aspnetcore.signalr.protocols.json/8.0.18",
+      "hashPath": "microsoft.aspnetcore.signalr.protocols.json.8.0.18.nupkg.sha512"
+    },
+    "Microsoft.AspNetCore.WebUtilities/8.0.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-JXFj5RAwracbDsNe32Ew3XAbOgCv3EcKHNHgkQtVE45JzlEd05HW4e9mj6R8kJ0HLN6uuRDZAXKjNsCSetr1Rw==",
+      "path": "microsoft.aspnetcore.webutilities/8.0.18",
+      "hashPath": "microsoft.aspnetcore.webutilities.8.0.18.nupkg.sha512"
+    },
+    "Microsoft.Bcl.AsyncInterfaces/6.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-UcSjPsst+DfAdJGVDsu346FX0ci0ah+lw3WRtn18NUwEqRt70HaOQ7lI72vy3+1LxtqI3T5GWwV39rQSrCzAeg==",
+      "path": "microsoft.bcl.asyncinterfaces/6.0.0",
+      "hashPath": "microsoft.bcl.asyncinterfaces.6.0.0.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.Analyzers/3.11.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-v/EW3UE8/lbEYHoC2Qq7AR/DnmvpgdtAMndfQNmpuIMx/Mto8L5JnuCfdBYtgvalQOtfNCnxFejxuRrryvUTsg==",
+      "path": "microsoft.codeanalysis.analyzers/3.11.0",
+      "hashPath": "microsoft.codeanalysis.analyzers.3.11.0.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.Common/4.14.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-PC3tuwZYnC+idaPuoC/AZpEdwrtX7qFpmnrfQkgobGIWiYmGi5MCRtl5mx6QrfMGQpK78X2lfIEoZDLg/qnuHg==",
+      "path": "microsoft.codeanalysis.common/4.14.0",
+      "hashPath": "microsoft.codeanalysis.common.4.14.0.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.CSharp/4.14.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-568a6wcTivauIhbeWcCwfWwIn7UV7MeHEBvFB2uzGIpM2OhJ4eM/FZ8KS0yhPoNxnSpjGzz7x7CIjTxhslojQA==",
+      "path": "microsoft.codeanalysis.csharp/4.14.0",
+      "hashPath": "microsoft.codeanalysis.csharp.4.14.0.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.CSharp.Scripting/4.14.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Ji6L9o7JY7tVMthoqInsksPLDE0tfAvJURC9Xe038N4FyXH2wKS4K/sG/bDbdJoK1oFIOLtyPEe2POJ+/AeGZg==",
+      "path": "microsoft.codeanalysis.csharp.scripting/4.14.0",
+      "hashPath": "microsoft.codeanalysis.csharp.scripting.4.14.0.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.Scripting.Common/4.14.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-YRFoYZQU4VPlB+Xwwtj8gIHXxMyuhGXyj207IWHcsSNaJtW83My0FGv6jtN9gC/HkxgjdMYJORPjBwUx3+FVjQ==",
+      "path": "microsoft.codeanalysis.scripting.common/4.14.0",
+      "hashPath": "microsoft.codeanalysis.scripting.common.4.14.0.nupkg.sha512"
+    },
+    "Microsoft.CSharp/4.7.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-pTj+D3uJWyN3My70i2Hqo+OXixq3Os2D1nJ2x92FFo6sk8fYS1m1WLNTs0Dc1uPaViH0YvEEwvzddQ7y4rhXmA==",
+      "path": "microsoft.csharp/4.7.0",
+      "hashPath": "microsoft.csharp.4.7.0.nupkg.sha512"
+    },
+    "Microsoft.Data.Sqlite/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zPyE8rASXQALTOHI/flV1YzCErlnuDm9Wv7jxYhC1KkheWBMJRJ95Yl8ZqXPa/8R16DJ3IZn8KnOVcqs3bYBmA==",
+      "path": "microsoft.data.sqlite/9.0.7",
+      "hashPath": "microsoft.data.sqlite.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.Data.Sqlite.Core/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-yjlU0Wu0tAexFPlo/bbkYFMWyEkVHqr5AONyh91YJ4KH+hys+eAzHQxd14aZwtQOgpJ5s9r3QL9+tVJww8w69Q==",
+      "path": "microsoft.data.sqlite.core/9.0.7",
+      "hashPath": "microsoft.data.sqlite.core.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.EntityFrameworkCore/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-PbD0q5ax15r91jD4TN7xbDCjldZSz4JfpYN4ZZjAkWeUyROkV92Ydg0O2/1keFA+2u3KPsDkJMmBKv2zQ06ZVg==",
+      "path": "microsoft.entityframeworkcore/9.0.7",
+      "hashPath": "microsoft.entityframeworkcore.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.EntityFrameworkCore.Abstractions/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-YUXNerEkCf4OANO+zjuMznpUW7R8XxSCqmBfYhBrbrJVc09i84KkNgeUTaOUXCGogSK/3d7ORRhMqfUobnejBg==",
+      "path": "microsoft.entityframeworkcore.abstractions/9.0.7",
+      "hashPath": "microsoft.entityframeworkcore.abstractions.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.EntityFrameworkCore.Analyzers/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-HqiPjAvjVOsyA1svnjL81/Wk2MRQYMK/lxKVWvw0f5IcA//VcxBepVSAqe7CFirdsPXqe8rFKEwZROWZTz7Jqw==",
+      "path": "microsoft.entityframeworkcore.analyzers/9.0.7",
+      "hashPath": "microsoft.entityframeworkcore.analyzers.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.EntityFrameworkCore.Relational/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Yo5joquG7L79H5BhtpqP8apu+KFOAYfvmj0dZnVkPElBY14wY5qva0SOcrDWzYw5BrJrhIArfCcJCJHBvMYiKg==",
+      "path": "microsoft.entityframeworkcore.relational/9.0.7",
+      "hashPath": "microsoft.entityframeworkcore.relational.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.EntityFrameworkCore.Sqlite/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-87dAv0nX4rBIa29L7sZdUZ1FE4NDn9J51g6WJ+j5dTUQwNEg52YDEmo+/TxBtRnBSAca9boo80k8F7+LzUo2qQ==",
+      "path": "microsoft.entityframeworkcore.sqlite/9.0.7",
+      "hashPath": "microsoft.entityframeworkcore.sqlite.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.EntityFrameworkCore.Sqlite.Core/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-DLB8n5Z7U8+xCkh+NSrvOlylCmveDg5RpPdqBftq5nU8Yt3vIdBg0X/YkESGDBWUL9h0vxuhgH2aqXL3FYz5tQ==",
+      "path": "microsoft.entityframeworkcore.sqlite.core/9.0.7",
+      "hashPath": "microsoft.entityframeworkcore.sqlite.core.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.Extensions.AmbientMetadata.Application/9.6.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-voKvEpXEsYtEhSiIVrYrZsMP7zEkBjquhqcvhxOCUen1i9TwdSwBmz7tN93IthTPA1nzXzWnz9huCZyegiYM8A==",
+      "path": "microsoft.extensions.ambientmetadata.application/9.6.0",
+      "hashPath": "microsoft.extensions.ambientmetadata.application.9.6.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.ApiDescription.Server/8.0.14": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-wH+yLZAhfDUnlz8gFGFzDhmYOG9Yb9KTKENENm65E9nmRu2oZ1eTtb2N3x6qgDZ4X3pISiW1PxD/HfSpxMBpNw==",
+      "path": "microsoft.extensions.apidescription.server/8.0.14",
+      "hashPath": "microsoft.extensions.apidescription.server.8.0.14.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Caching.Abstractions/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-30necCQehcg9lFkMEIE7HczcoYGML8GUH6jlincA18d896fLZM9wl5tpTPJHgzANQE/6KXRLZSWbgevgg5csSw==",
+      "path": "microsoft.extensions.caching.abstractions/9.0.7",
+      "hashPath": "microsoft.extensions.caching.abstractions.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Caching.Memory/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-nDu6c8fwrHQYccLnWnvyElrdkL3rZ97TZNqL+niMFUcApVBHdpDmKcRvciGymJ4Y0iLDTOo5J2XhDQEbNb+dFg==",
+      "path": "microsoft.extensions.caching.memory/9.0.7",
+      "hashPath": "microsoft.extensions.caching.memory.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Compliance.Abstractions/9.6.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-EsW9aUhkHYfb75wkx24BuusOQbh2BRTSh052Fki2APn3puH1q9owynut1jWMq0Rm/C4zhyw6LAd+F6PX8HUi4Q==",
+      "path": "microsoft.extensions.compliance.abstractions/9.6.0",
+      "hashPath": "microsoft.extensions.compliance.abstractions.9.6.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-oxGR51+w5cXm5B9gU6XwpAB2sTiyPSmZm7hjvv0rzRnmL5o/KZzE103AuQj7sK26OBupjVzU/bZxDWvvU4nhEg==",
+      "path": "microsoft.extensions.configuration/9.0.7",
+      "hashPath": "microsoft.extensions.configuration.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.Abstractions/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-lut/kiVvNsQ120VERMUYSFhpXPpKjjql+giy03LesASPBBcC0o6+aoFdzJH9GaYpFTQ3fGVhVjKjvJDoAW5/IQ==",
+      "path": "microsoft.extensions.configuration.abstractions/9.0.7",
+      "hashPath": "microsoft.extensions.configuration.abstractions.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.Binder/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ExY+zXHhU4o9KC2alp3ZdLWyVWVRSn5INqax5ABk+HEOHlAHzomhJ7ek9HHliyOMiVGoYWYaMFOGr9q59mSAGA==",
+      "path": "microsoft.extensions.configuration.binder/9.0.7",
+      "hashPath": "microsoft.extensions.configuration.binder.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.FileExtensions/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3LVg32iMfR9ENeegXAo73L+877iOcQauLJsXlKZNVSsLA/HbPgClZdeMGdjLSkaidYw3l02XbXTlOdGYNgu91Q==",
+      "path": "microsoft.extensions.configuration.fileextensions/9.0.7",
+      "hashPath": "microsoft.extensions.configuration.fileextensions.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Configuration.Json/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3HQV326liEInT9UKEc+k73f1ECwNhvDS/DJAe5WvtMKDJTJqTH2ujrUC2ZlK/j6pXyPbV9f0Ku8JB20JveGImg==",
+      "path": "microsoft.extensions.configuration.json/9.0.7",
+      "hashPath": "microsoft.extensions.configuration.json.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-i05AYA91vgq0as84ROVCyltD2gnxaba/f1Qw2rG7mUsS0gv8cPTr1Gm7jPQHq7JTr4MJoQUcanLVs16tIOUJaQ==",
+      "path": "microsoft.extensions.dependencyinjection/9.0.7",
+      "hashPath": "microsoft.extensions.dependencyinjection.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection.Abstractions/9.0.8": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-xY3lTjj4+ZYmiKIkyWitddrp1uL5uYiweQjqo4BKBw01ZC4HhcfgLghDpPZcUlppgWAFqFy9SgkiYWOMx365pw==",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/9.0.8",
+      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.9.0.8.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection.AutoActivation/9.6.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-71KqPTemVxSAYf4iv4lYFrL684MLwcTciLOHfoaWzxHG0U7ASWy/cQG8mNGB5Wy59H7eKTeuiNjvKXTebxlKWA==",
+      "path": "microsoft.extensions.dependencyinjection.autoactivation/9.6.0",
+      "hashPath": "microsoft.extensions.dependencyinjection.autoactivation.9.6.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyModel/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-aXEt8QW1Fj9aC81GfkMtfip4wfbkEA7VBvNkx6Rx6ZKyqXIF/9qzRtH6v/2096IDK4lt6dlQp5Ajf+kjHfUdOA==",
+      "path": "microsoft.extensions.dependencymodel/9.0.7",
+      "hashPath": "microsoft.extensions.dependencymodel.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Diagnostics/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-6ykfInm6yw7pPHJACgnrPUXxUWVslFnzad44K/siXk6Ovan6fNMnXxI5X9vphHJuZ4JbMOdPIgsfTmLD+Dyxug==",
+      "path": "microsoft.extensions.diagnostics/9.0.7",
+      "hashPath": "microsoft.extensions.diagnostics.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Diagnostics.Abstractions/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-d39Ov1JpeWCGLCOTinlaDkujhrSAQ0HFxb7Su1BjhCKBfmDcQ6Ia1i3JI6kd3NFgwi1dexTunu82daDNwt7E6w==",
+      "path": "microsoft.extensions.diagnostics.abstractions/9.0.7",
+      "hashPath": "microsoft.extensions.diagnostics.abstractions.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Diagnostics.ExceptionSummarization/9.6.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-cquw9eHjO7sJ+t6hC++Zd+UjelvxfAnmmfwIq7KnGllcxBg24VEsmIq5gODxYhxXN4rWOvmnIwix0ze2p5GbgA==",
+      "path": "microsoft.extensions.diagnostics.exceptionsummarization/9.6.0",
+      "hashPath": "microsoft.extensions.diagnostics.exceptionsummarization.9.6.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Features/8.0.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-TflSnyz8Cc16IWNif+/sbZ5GsCcoD2od8oe6tajW75DbUtYGOsDv3tNRBV+8nRsOz/ETBuMPFAgXbllNdHFQxQ==",
+      "path": "microsoft.extensions.features/8.0.18",
+      "hashPath": "microsoft.extensions.features.8.0.18.nupkg.sha512"
+    },
+    "Microsoft.Extensions.FileProviders.Abstractions/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-y9djCca1cz/oz/J8jTxtoecNiNvaiGBJeWd7XOPxonH+FnfHqcfslJMcSr5JMinmWFyS7eh3C9L6m6oURZ5lSA==",
+      "path": "microsoft.extensions.fileproviders.abstractions/9.0.7",
+      "hashPath": "microsoft.extensions.fileproviders.abstractions.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.Extensions.FileProviders.Embedded/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-TuRh62KcoOvaSDCbtHT8K0WYptZysYQHPRRNfOgqF7ZUtUL4O0WMV8RdxbtDFJDsg3jv9bgHwXbrgwTeI9+5uQ==",
+      "path": "microsoft.extensions.fileproviders.embedded/8.0.0",
+      "hashPath": "microsoft.extensions.fileproviders.embedded.8.0.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.FileProviders.Physical/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-JYEPYrb+YBpFTCdmSBrk8cg3wAi1V4so7ccq04qbhg3FQHQqgJk28L3heEOKMXcZobOBUjTnGCFJD49Ez9kG5w==",
+      "path": "microsoft.extensions.fileproviders.physical/9.0.7",
+      "hashPath": "microsoft.extensions.fileproviders.physical.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.Extensions.FileSystemGlobbing/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5VKpTH2ME0SSs0lrtkpKgjCeHzXR5ka/H+qThPwuWi78wHubApZ/atD7w69FDt0OOM7UMV6LIbkqEQgoby4IXA==",
+      "path": "microsoft.extensions.filesystemglobbing/9.0.7",
+      "hashPath": "microsoft.extensions.filesystemglobbing.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Hosting.Abstractions/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-yG2JCXAR+VqI1mKqynLPNJlNlrUJeEISEpX4UznOp2uM4IEFz3pDDauzyMvTjICutEJtOigJ1yWBvxbaIlibBw==",
+      "path": "microsoft.extensions.hosting.abstractions/9.0.7",
+      "hashPath": "microsoft.extensions.hosting.abstractions.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Http/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-KV2DyFzTyZlrmKBF7IHrg+OhdetkeeByC35vVp50CZogNCbO6c4nzBcjJNnGU0S+CMcrvsN2s8OI5lHwL0wv8A==",
+      "path": "microsoft.extensions.http/9.0.7",
+      "hashPath": "microsoft.extensions.http.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Http.Diagnostics/9.6.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-FEhMpnH7OANl7ux2wuByvRYqqdRQGC7l2RKOd5FDFXySeWhqJnYWEaQPMqgNk1v108N3fIFmIEnGTOBHDpVP+Q==",
+      "path": "microsoft.extensions.http.diagnostics/9.6.0",
+      "hashPath": "microsoft.extensions.http.diagnostics.9.6.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Http.Polly/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-yNxyW6TOrY6AVJhIJlV/bwqyea0QTrX8Yg7ysVX5y0HthjjtbqodYxJ6HNBEv6Acy+ZCEE8xWdo80jCeJW4/YA==",
+      "path": "microsoft.extensions.http.polly/9.0.7",
+      "hashPath": "microsoft.extensions.http.polly.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Http.Resilience/9.6.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Np2a8u0ttPzqSrfVlVNRavKNzrzrbLAEsd0gR0KX5jIVOp7SVlPQdAHBTBh8/Hd7Amni9STSBWE2hoxq2pu3XA==",
+      "path": "microsoft.extensions.http.resilience/9.6.0",
+      "hashPath": "microsoft.extensions.http.resilience.9.6.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Localization/8.0.12": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Ef7P8kpJzX/khXB8oYxt3vFHXw48uWY+NirCrh8u8gokCHxr/Noc3OxME+Ji1ugqoMvUVSPu73mYctmUMDlOCA==",
+      "path": "microsoft.extensions.localization/8.0.12",
+      "hashPath": "microsoft.extensions.localization.8.0.12.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Localization.Abstractions/8.0.12": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-bgwe0gy9v12hr6gLAXIeEWaTYm295Nfmp7B/DLmS75GBJXvs4JHn7pi8gn3jXMNNkNIkx9iWG+pXKmLAmjdGZg==",
+      "path": "microsoft.extensions.localization.abstractions/8.0.12",
+      "hashPath": "microsoft.extensions.localization.abstractions.8.0.12.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-fdIeQpXYV8yxSWG03cCbU2Otdrq4NWuhnQLXokWLv3L9YcK055E7u8WFJvP+uuP4CFeCEoqZQL4yPcjuXhCZrg==",
+      "path": "microsoft.extensions.logging/9.0.7",
+      "hashPath": "microsoft.extensions.logging.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging.Abstractions/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-sMM6NEAdUTE/elJ2wqjOi0iBWqZmSyaTByLF9e8XHv6DRJFFnOe0N+s8Uc6C91E4SboQCfLswaBIZ+9ZXA98AA==",
+      "path": "microsoft.extensions.logging.abstractions/9.0.7",
+      "hashPath": "microsoft.extensions.logging.abstractions.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging.Configuration/8.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-QWwTrsgOnJMmn+XUslm8D2H1n3PkP/u/v52FODtyBc/k4W9r3i2vcXXeeX/upnzllJYRRbrzVzT0OclfNJtBJA==",
+      "path": "microsoft.extensions.logging.configuration/8.0.1",
+      "hashPath": "microsoft.extensions.logging.configuration.8.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.ObjectPool/8.0.17": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-oJ5DKTHz+tOypwwppLmtNaffUVDg9ouMndOdnERRRv2BeipuoLTW7i9HIbztGDU7fs/th9wFSJWM5ELw1GiGtA==",
+      "path": "microsoft.extensions.objectpool/8.0.17",
+      "hashPath": "microsoft.extensions.objectpool.8.0.17.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Options/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-trJnF6cRWgR5uMmHpGoHmM1wOVFdIYlELlkO9zX+RfieK0321Y55zrcs4AaEymKup7dxgEN/uJU25CAcMNQRXw==",
+      "path": "microsoft.extensions.options/9.0.7",
+      "hashPath": "microsoft.extensions.options.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Options.ConfigurationExtensions/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-pE/jeAWHEIy/8HsqYA+I1+toTsdvsv+WywAcRoNSvPoFwjOREa8Fqn7D0/i0PbiXsDLFupltTTctliePx8ib4w==",
+      "path": "microsoft.extensions.options.configurationextensions/9.0.7",
+      "hashPath": "microsoft.extensions.options.configurationextensions.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Primitives/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ti/zD9BuuO50IqlvhWQs9GHxkCmoph5BHjGiWKdg2t6Or8XoyAfRJiKag+uvd/fpASnNklfsB01WpZ4fhAe0VQ==",
+      "path": "microsoft.extensions.primitives/9.0.7",
+      "hashPath": "microsoft.extensions.primitives.9.0.7.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Resilience/9.6.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-JhfQk0u4XYGD21fMUvAxmzzVM3CMN2Xy3yemutEBECoSP5ND/7jEG4daL0NODSPtq6rd9Pk7SumnBfxyV3+zxw==",
+      "path": "microsoft.extensions.resilience/9.6.0",
+      "hashPath": "microsoft.extensions.resilience.9.6.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Telemetry/9.6.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-4k56GlByl+4gxwMHDMJ/MglbmjPPddLgd21RHZlSfx4WWLqiES/GJ/sHVCrKVjdIQHdcR5MLWvplfuqgj4H+VQ==",
+      "path": "microsoft.extensions.telemetry/9.6.0",
+      "hashPath": "microsoft.extensions.telemetry.9.6.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Telemetry.Abstractions/9.6.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-LKkpXv0KCFC7oPzkqwNMgBfBImd8I57e6W1mtnvw5KCwMZ/1iS5PsWQiSxp17J91crAyKv5KosRF6lNK2j9EBQ==",
+      "path": "microsoft.extensions.telemetry.abstractions/9.6.0",
+      "hashPath": "microsoft.extensions.telemetry.abstractions.9.6.0.nupkg.sha512"
+    },
+    "Microsoft.IdentityModel.Abstractions/7.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-33eTIA2uO/L9utJjZWbKsMSVsQf7F8vtd6q5mQX7ZJzNvCpci5fleD6AeANGlbbb7WX7XKxq9+Dkb5e3GNDrmQ==",
+      "path": "microsoft.identitymodel.abstractions/7.1.2",
+      "hashPath": "microsoft.identitymodel.abstractions.7.1.2.nupkg.sha512"
+    },
+    "Microsoft.IdentityModel.JsonWebTokens/7.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-cloLGeZolXbCJhJBc5OC05uhrdhdPL6MWHuVUnkkUvPDeK7HkwThBaLZ1XjBQVk9YhxXE2OvHXnKi0PLleXxDg==",
+      "path": "microsoft.identitymodel.jsonwebtokens/7.1.2",
+      "hashPath": "microsoft.identitymodel.jsonwebtokens.7.1.2.nupkg.sha512"
+    },
+    "Microsoft.IdentityModel.Logging/7.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-YCxBt2EeJP8fcXk9desChkWI+0vFqFLvBwrz5hBMsoh0KJE6BC66DnzkdzkJNqMltLromc52dkdT206jJ38cTw==",
+      "path": "microsoft.identitymodel.logging/7.1.2",
+      "hashPath": "microsoft.identitymodel.logging.7.1.2.nupkg.sha512"
+    },
+    "Microsoft.IdentityModel.Protocols/7.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-SydLwMRFx6EHPWJ+N6+MVaoArN1Htt92b935O3RUWPY1yUF63zEjvd3lBu79eWdZUwedP8TN2I5V9T3nackvIQ==",
+      "path": "microsoft.identitymodel.protocols/7.1.2",
+      "hashPath": "microsoft.identitymodel.protocols.7.1.2.nupkg.sha512"
+    },
+    "Microsoft.IdentityModel.Protocols.OpenIdConnect/7.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-6lHQoLXhnMQ42mGrfDkzbIOR3rzKM1W1tgTeMPLgLCqwwGw0d96xFi/UiX/fYsu7d6cD5MJiL3+4HuI8VU+sVQ==",
+      "path": "microsoft.identitymodel.protocols.openidconnect/7.1.2",
+      "hashPath": "microsoft.identitymodel.protocols.openidconnect.7.1.2.nupkg.sha512"
+    },
+    "Microsoft.IdentityModel.Tokens/7.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-oICJMqr3aNEDZOwnH5SK49bR6Z4aX0zEAnOLuhloumOSuqnNq+GWBdQyrgILnlcT5xj09xKCP/7Y7gJYB+ls/g==",
+      "path": "microsoft.identitymodel.tokens/7.1.2",
+      "hashPath": "microsoft.identitymodel.tokens.7.1.2.nupkg.sha512"
+    },
+    "Microsoft.IO.RecyclableMemoryStream/3.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-s/s20YTVY9r9TPfTrN5g8zPF1YhwxyqO6PxUkrYTGI2B+OGPe9AdajWZrLhFqXIvqIW23fnUE4+ztrUWNU1+9g==",
+      "path": "microsoft.io.recyclablememorystream/3.0.1",
+      "hashPath": "microsoft.io.recyclablememorystream.3.0.1.nupkg.sha512"
+    },
+    "Microsoft.JSInterop/8.0.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5cRn6C2NAvxYc5jxWonC/4VvNd1MnrO/Ui4bLvw9GsGdk2pfRnaCuD1YIsEsQOO0ac0rCm/KBJbw2GRlQS2B6g==",
+      "path": "microsoft.jsinterop/8.0.18",
+      "hashPath": "microsoft.jsinterop.8.0.18.nupkg.sha512"
+    },
+    "Microsoft.JSInterop.WebAssembly/8.0.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Mrf+oPJI8Abc+lQNlgup2sf0wVDAVb8rs40olvPwcuSMdGBIh4GlMR+tw6mKg0LQupVIjSj9l0ouxPejGyaxRA==",
+      "path": "microsoft.jsinterop.webassembly/8.0.5",
+      "hashPath": "microsoft.jsinterop.webassembly.8.0.5.nupkg.sha512"
+    },
+    "Microsoft.Net.Http.Headers/8.0.18": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-nZzp9rQYwGgBHTAq342qAM4osoD0sS67n1jdTa8fELNYfnUKpMmUfZ6rpBJsRnuizFT0+poIZd3aMSh6XbXqXA==",
+      "path": "microsoft.net.http.headers/8.0.18",
+      "hashPath": "microsoft.net.http.headers.8.0.18.nupkg.sha512"
+    },
+    "Microsoft.NETCore.Platforms/1.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-kz0PEW2lhqygehI/d6XsPCQzD7ff7gUJaVGPVETX611eadGsA3A877GdSlU0LRVMCTH/+P3o2iDTak+S08V2+A==",
+      "path": "microsoft.netcore.platforms/1.1.0",
+      "hashPath": "microsoft.netcore.platforms.1.1.0.nupkg.sha512"
+    },
+    "Microsoft.NETCore.Targets/1.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-aOZA3BWfz9RXjpzt0sRJJMjAscAUm3Hoa4UWAfceV9UTYxgwZ1lZt5nO2myFf+/jetYQo4uTP7zS8sJY67BBxg==",
+      "path": "microsoft.netcore.targets/1.1.0",
+      "hashPath": "microsoft.netcore.targets.1.1.0.nupkg.sha512"
+    },
+    "MudBlazor/8.11.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-WeQTp5l7yYMxFrXlmI51bfIYv4LsFl/ClNruNdJBumG+ods1RkX61gFhlcv3XLmg4EMs5w6a+WqTWCwolYXg7A==",
+      "path": "mudblazor/8.11.0",
+      "hashPath": "mudblazor.8.11.0.nupkg.sha512"
+    },
+    "Namotion.Reflection/3.4.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ZHrvPdAg7zV78iOTiH9ua+34rBfn4iH6Bjfo2bzUHOGD3KkjGUvqxBFy+v9p6qwV+GEeYWl4NOqXH8tVcZOMpw==",
+      "path": "namotion.reflection/3.4.2",
+      "hashPath": "namotion.reflection.3.4.2.nupkg.sha512"
+    },
+    "Newtonsoft.Json/13.0.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-HrC5BXdl00IP9zeV+0Z848QWPAoCr9P3bDEZguI+gkLcBKAOxix/tLEAAHC+UvDNPv4a2d18lOReHMOagPa+zQ==",
+      "path": "newtonsoft.json/13.0.3",
+      "hashPath": "newtonsoft.json.13.0.3.nupkg.sha512"
+    },
+    "NJsonSchema/11.3.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-QXvelMLKz1NsMPc0HndaaxryNIV1V+AFYuZV9w3H6e+03jp3f3n1w8XLcIaA5WA51EHQdZEP4V2Bfgl6kpxDKg==",
+      "path": "njsonschema/11.3.2",
+      "hashPath": "njsonschema.11.3.2.nupkg.sha512"
+    },
+    "NJsonSchema.Annotations/11.3.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-rSwQFKdLlq/lbAJfYqI5KBE46KJCbc99L6G9XM1nVpCOxE0eoaNE8+fkJ7Ws+I5VqP7oEPGKXTR3Q7PmYoeTDA==",
+      "path": "njsonschema.annotations/11.3.2",
+      "hashPath": "njsonschema.annotations.11.3.2.nupkg.sha512"
+    },
+    "NJsonSchema.NewtonsoftJson/11.3.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-qb93cjF/X6ifcdVfMjDV0ItfN1/7np2buKOn7pZqOBRBA0gU5TzKw4lJtblA7EQh2hXqx7ptDcbuYGKfaYfLWw==",
+      "path": "njsonschema.newtonsoftjson/11.3.2",
+      "hashPath": "njsonschema.newtonsoftjson.11.3.2.nupkg.sha512"
+    },
+    "NJsonSchema.Yaml/11.3.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-xGPr+gJYcNquAN2YTFyLZvJPRO01nCmuzU8vvxozTEqYO97JRo/Lip0JrulVyqZoaqnUCtbCvgIRCrS/4XqWaw==",
+      "path": "njsonschema.yaml/11.3.2",
+      "hashPath": "njsonschema.yaml.11.3.2.nupkg.sha512"
+    },
+    "NSwag.Annotations/14.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-2K/V0IJz1ffJ+A5hvaPkE6TAP4uty2U2e4dOom0LD69hG6iKNF7aEfVMMeLJgGcspl8B+W7X2Ys+RPy74SJnPg==",
+      "path": "nswag.annotations/14.4.0",
+      "hashPath": "nswag.annotations.14.4.0.nupkg.sha512"
+    },
+    "NSwag.AspNetCore/14.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-kgnCLBfb4Giih/wkHWU1XVPEvV43Q7OLqMk3/h88nuH2e1JmkBlRf49Pxx1jL87X+0Ewj45myjT5jfCgoLsPFA==",
+      "path": "nswag.aspnetcore/14.4.0",
+      "hashPath": "nswag.aspnetcore.14.4.0.nupkg.sha512"
+    },
+    "NSwag.Core/14.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Zo79LJPCJa2KcD2BblRGTQJp7c2ZduZZg0xeI+D8hmcfgHpuQhOHYdd2WSS+cYfO2sEZVtnsbrYM+SGvKvNMCw==",
+      "path": "nswag.core/14.4.0",
+      "hashPath": "nswag.core.14.4.0.nupkg.sha512"
+    },
+    "NSwag.Core.Yaml/14.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-qb80vaks2eX6l1c6a8N1xxgUOGJvRrEKzTL1VS6oR1gP9R4+/pZFCuHF0uFvw9x9CmpF2UwbuZWdylz5KkrE+g==",
+      "path": "nswag.core.yaml/14.4.0",
+      "hashPath": "nswag.core.yaml.14.4.0.nupkg.sha512"
+    },
+    "NSwag.Generation/14.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ll9EvxxwBlcJiAUAOWtgYN3N8hKuzR7sHPfv7VmVy7Joyin3sjAaY/+tBBBi1s/NydTxUPpZ+IlThEaFFc7xfA==",
+      "path": "nswag.generation/14.4.0",
+      "hashPath": "nswag.generation.14.4.0.nupkg.sha512"
+    },
+    "NSwag.Generation.AspNetCore/14.4.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-b1+qdKuThjkuJkL72QiL0ziGiR39O4DgJY7f3C+MnmRGGRjXj4BoEKvJXkZyi6Dn2M7Li/vMVKoHQCaQjrYwlA==",
+      "path": "nswag.generation.aspnetcore/14.4.0",
+      "hashPath": "nswag.generation.aspnetcore.14.4.0.nupkg.sha512"
+    },
+    "Open.Linq.AsyncExtensions/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-bqH1CfR6aEygglNbIwTglBugn9tplvOi2Urn7qiwjW5fO/n3OLSgdIQ09MptMVPa0F/HHG3fcsjNP9Zp2CxUPg==",
+      "path": "open.linq.asyncextensions/1.2.0",
+      "hashPath": "open.linq.asyncextensions.1.2.0.nupkg.sha512"
+    },
+    "Parlot/1.3.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-F22bBSTGJgzJBBngX7SmgPzbCjrzwt4sPIOUlQ/K9p3mvau+o0mGnDxYTTik7ODOjXBDalpsZacaa8eSnPoEFw==",
+      "path": "parlot/1.3.5",
+      "hashPath": "parlot.1.3.5.nupkg.sha512"
+    },
+    "Polly/8.6.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Lj8xVTtETAEUB0z0/c75vanP2mhKnuPXtyJlDWGgvv7v5i+MQcNK3K8Zvl7VjCOO4Ko4cxUlQr9Hb76DsV/khA==",
+      "path": "polly/8.6.0",
+      "hashPath": "polly.8.6.0.nupkg.sha512"
+    },
+    "Polly.Core/8.6.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3CY5h0gITrx+Ei5JvzZpuYLj0yEJquLeGLT9to4isjR7CN017ePDe1Fyp5bwEytu473CbWYiYDGEeY4uE8Iujw==",
+      "path": "polly.core/8.6.0",
+      "hashPath": "polly.core.8.6.0.nupkg.sha512"
+    },
+    "Polly.Extensions/8.6.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-omG49EMgfjXgiBLrwr5PYgGghYn2e12Pw5CMQ2Agax+rv6kCW/DHokd9WHe8t7I2elxPubNrhiDrxqOiQCwMrA==",
+      "path": "polly.extensions/8.6.0",
+      "hashPath": "polly.extensions.8.6.0.nupkg.sha512"
+    },
+    "Polly.Extensions.Http/3.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-drrG+hB3pYFY7w1c3BD+lSGYvH2oIclH8GRSehgfyP5kjnFnHKQuuBhuHLv+PWyFuaTDyk/vfRpnxOzd11+J8g==",
+      "path": "polly.extensions.http/3.0.0",
+      "hashPath": "polly.extensions.http.3.0.0.nupkg.sha512"
+    },
+    "Polly.RateLimiting/8.4.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ehTImQ/eUyO07VYW2WvwSmU9rRH200SKJ/3jku9rOkyWE0A2JxNFmAVms8dSn49QLSjmjFRRSgfNyOgr/2PSmA==",
+      "path": "polly.ratelimiting/8.4.2",
+      "hashPath": "polly.ratelimiting.8.4.2.nupkg.sha512"
+    },
+    "Radzen.Blazor/7.1.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Z4G4EX+mYLR5pGszSwYpg5URq1TIQwTWAOwwRHdDUslZ7K6ECNbGc5nvgNzitBRG6DyI1+YkD1P4+q4eWcEfCw==",
+      "path": "radzen.blazor/7.1.7",
+      "hashPath": "radzen.blazor.7.1.7.nupkg.sha512"
+    },
+    "Refit/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-gXRmIy3Va0mwwr8usnqVRQFoFIJaJGlWTTXBlwxIkHB/xwXnq1Ybs1YNA2BM1O4G46JLLlGjg6YOwrTZusuY3Q==",
+      "path": "refit/8.0.0",
+      "hashPath": "refit.8.0.0.nupkg.sha512"
+    },
+    "Refit.HttpClientFactory/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-dwtmrqHkhuwDmG9qE8+rNnv6YFo132G1Ma+GCXupZQsdQcMN4U1uYaxoJVanRIPdieQGkQRcdxjkFhwO1LuRoA==",
+      "path": "refit.httpclientfactory/8.0.0",
+      "hashPath": "refit.httpclientfactory.8.0.0.nupkg.sha512"
+    },
+    "Scrutor/6.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-m4+0RdgnX+jeiaqteq9x5SwEtuCjWG0KTw1jBjCzn7V8mCanXKoeF8+59E0fcoRbAjdEq6YqHFCmxZ49Kvqp3g==",
+      "path": "scrutor/6.1.0",
+      "hashPath": "scrutor.6.1.0.nupkg.sha512"
+    },
+    "ShortGuid/2.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-I/bXxaY4BDC0mUCJvF9ZlUfWsq3nRswv53gyNrxqg5SmOObDkggNl7v21tHHMQaPC3PW6xdMS1IHeGzFi2GuAQ==",
+      "path": "shortguid/2.0.1",
+      "hashPath": "shortguid.2.0.1.nupkg.sha512"
+    },
+    "Snappier/1.1.6": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-aLJu7Q0mVk0e9QwjJLEh70tXQ0Url8fHITrHXwqF+eq7N20jGMOhkmTXUUjpPim+rCm0I4fARcVBRzJPSipN+w==",
+      "path": "snappier/1.1.6",
+      "hashPath": "snappier.1.1.6.nupkg.sha512"
+    },
+    "SQLitePCLRaw.bundle_e_sqlite3/2.1.10": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-UxWuisvZ3uVcVOLJQv7urM/JiQH+v3TmaJc1BLKl5Dxfm/nTzTUrqswCqg/INiYLi61AXnHo1M1JPmPqqLnAdg==",
+      "path": "sqlitepclraw.bundle_e_sqlite3/2.1.10",
+      "hashPath": "sqlitepclraw.bundle_e_sqlite3.2.1.10.nupkg.sha512"
+    },
+    "SQLitePCLRaw.core/2.1.10": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Ii8JCbC7oiVclaE/mbDEK000EFIJ+ShRPwAvvV89GOZhQ+ZLtlnSWl6ksCNMKu/VGXA4Nfi2B7LhN/QFN9oBcw==",
+      "path": "sqlitepclraw.core/2.1.10",
+      "hashPath": "sqlitepclraw.core.2.1.10.nupkg.sha512"
+    },
+    "SQLitePCLRaw.lib.e_sqlite3/2.1.10": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-mAr69tDbnf3QJpRy2nJz8Qdpebdil00fvycyByR58Cn9eARvR+UiG2Vzsp+4q1tV3ikwiYIjlXCQFc12GfebbA==",
+      "path": "sqlitepclraw.lib.e_sqlite3/2.1.10",
+      "hashPath": "sqlitepclraw.lib.e_sqlite3.2.1.10.nupkg.sha512"
+    },
+    "SQLitePCLRaw.provider.e_sqlite3/2.1.10": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-uZVTi02C1SxqzgT0HqTWatIbWGb40iIkfc3FpFCpE/r7g6K0PqzDUeefL6P6HPhDtc6BacN3yQysfzP7ks+wSQ==",
+      "path": "sqlitepclraw.provider.e_sqlite3/2.1.10",
+      "hashPath": "sqlitepclraw.provider.e_sqlite3.2.1.10.nupkg.sha512"
+    },
+    "System.Collections.Immutable/9.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-QhkXUl2gNrQtvPmtBTQHb0YsUrDiDQ2QS09YbtTTiSjGcf7NBqtYbrG/BE06zcBPCKEwQGzIv13IVdXNOSub2w==",
+      "path": "system.collections.immutable/9.0.0",
+      "hashPath": "system.collections.immutable.9.0.0.nupkg.sha512"
+    },
+    "System.CommandLine/2.0.0-beta4.22272.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-1uqED/q2H0kKoLJ4+hI2iPSBSEdTuhfCYADeJrAqERmiGQ2NNacYKRNEQ+gFbU4glgVyK8rxI+ZOe1onEtr/Pg==",
+      "path": "system.commandline/2.0.0-beta4.22272.1",
+      "hashPath": "system.commandline.2.0.0-beta4.22272.1.nupkg.sha512"
+    },
+    "System.Diagnostics.DiagnosticSource/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-i0uHOKl+qabSYMpY8i676wgi8TI9D3yJIh9s8eog9xhcIqWiA+8khfYkAumCmTkJNMsI7qV527VTeSiQc6tPWA==",
+      "path": "system.diagnostics.diagnosticsource/9.0.7",
+      "hashPath": "system.diagnostics.diagnosticsource.9.0.7.nupkg.sha512"
+    },
+    "System.IdentityModel.Tokens.Jwt/7.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Thhbe1peAmtSBFaV/ohtykXiZSOkx59Da44hvtWfIMFofDA3M3LaVyjstACf2rKGn4dEDR2cUpRAZ0Xs/zB+7Q==",
+      "path": "system.identitymodel.tokens.jwt/7.1.2",
+      "hashPath": "system.identitymodel.tokens.jwt.7.1.2.nupkg.sha512"
+    },
+    "System.IO.Pipelines/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-I9KHYFNKQkufs/Ec7evpPPSu2HkuW+jNpq1kT0WOWjzuN6BjxRYy7CuWNLjQmuBzcKd9vKrHaPGcHVxSF5DadQ==",
+      "path": "system.io.pipelines/9.0.7",
+      "hashPath": "system.io.pipelines.9.0.7.nupkg.sha512"
+    },
+    "System.Linq.Async/6.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-0YhHcaroWpQ9UCot3Pizah7ryAzQhNvobLMSxeDIGmnXfkQn8u5owvpOH0K6EVB+z9L7u6Cc4W17Br/+jyttEQ==",
+      "path": "system.linq.async/6.0.1",
+      "hashPath": "system.linq.async.6.0.1.nupkg.sha512"
+    },
+    "System.Linq.Dynamic.Core/1.6.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-NCldHajaCst63aFWXgkrRZOqt21LEDyQ/C0yKAlyuLRunbEaoxxrEm0qII0B6FXU7BE2qZjPRw2Dt5841VNE7w==",
+      "path": "system.linq.dynamic.core/1.6.5",
+      "hashPath": "system.linq.dynamic.core.1.6.5.nupkg.sha512"
+    },
+    "System.Memory/4.5.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3oDzvc/zzetpTKWMShs1AADwZjQ/36HnsufHRPcOjyRAAMLDlu2iD33MBI2opxnezcVUtXyqDXXjoFMOU9c7SA==",
+      "path": "system.memory/4.5.3",
+      "hashPath": "system.memory.4.5.3.nupkg.sha512"
+    },
+    "System.Reflection.Metadata/9.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ANiqLu3DxW9kol/hMmTWbt3414t9ftdIuiIU7j80okq2YzAueo120M442xk1kDJWtmZTqWQn7wHDvMRipVOEOQ==",
+      "path": "system.reflection.metadata/9.0.0",
+      "hashPath": "system.reflection.metadata.9.0.0.nupkg.sha512"
+    },
+    "System.Runtime/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-JufQi0vPQ0xGnAczR13AUFglDyVYt4Kqnz1AZaiKZ5+GICq0/1MH/mO/eAJHt/mHW1zjKBJd7kV26SrxddAhiw==",
+      "path": "system.runtime/4.3.0",
+      "hashPath": "system.runtime.4.3.0.nupkg.sha512"
+    },
+    "System.Text.Encodings.Web/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-WswuKENaV4gC4ZYZi8BhehJHHRdyZQzXEYv/lV8DHW9FwkdnKaTutdRbK/S1wHZtKUUzzptBPAX2XOxdoURkMw==",
+      "path": "system.text.encodings.web/9.0.7",
+      "hashPath": "system.text.encodings.web.9.0.7.nupkg.sha512"
+    },
+    "System.Text.Json/9.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-u/lN2FEEXs3ghj2ta8tWA4r2MS9Yni07K7jDmnz8h1UPDf0lIIIEMkWx383Zz4fJjJio7gDl+00RYuQ/7R8ZQw==",
+      "path": "system.text.json/9.0.7",
+      "hashPath": "system.text.json.9.0.7.nupkg.sha512"
+    },
+    "System.Threading.Channels/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-CMaFr7v+57RW7uZfZkPExsPB6ljwzhjACWW1gfU35Y56rk72B/Wu+sTqxVmGSk4SFUlPc3cjeKND0zktziyjBA==",
+      "path": "system.threading.channels/8.0.0",
+      "hashPath": "system.threading.channels.8.0.0.nupkg.sha512"
+    },
+    "System.Threading.RateLimiting/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-7mu9v0QDv66ar3DpGSZHg9NuNcxDaaAcnMULuZlaTpP9+hwXhrxNGsF5GmLkSHxFdb5bBc1TzeujsRgTrPWi+Q==",
+      "path": "system.threading.ratelimiting/8.0.0",
+      "hashPath": "system.threading.ratelimiting.8.0.0.nupkg.sha512"
+    },
+    "System.Threading.Thread/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-OHmbT+Zz065NKII/ZHcH9XO1dEuLGI1L2k7uYss+9C1jLxTC9kTZZuzUOyXHayRk+dft9CiDf3I/QZ0t8JKyBQ==",
+      "path": "system.threading.thread/4.3.0",
+      "hashPath": "system.threading.thread.4.3.0.nupkg.sha512"
+    },
+    "TestableIO.System.IO.Abstractions/21.0.22": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-yq3I8rUjNoo4JTOT3jbGfTM5VfowaSYiooDO2bfvQe6XGVyZiSIzaKyCmSnuUEyuktw6zzuVE1lJnUeDhJWtyQ==",
+      "path": "testableio.system.io.abstractions/21.0.22",
+      "hashPath": "testableio.system.io.abstractions.21.0.22.nupkg.sha512"
+    },
+    "TestableIO.System.IO.Abstractions.Wrappers/21.0.22": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ETpw1B6VOsQ5zbfqxqLKjITnMvB9M0K5/bK8qJc6jih+tnlKQmtnnOPSS+OeKCqsZDYeHxPNp4ytQPJS3R+WXA==",
+      "path": "testableio.system.io.abstractions.wrappers/21.0.22",
+      "hashPath": "testableio.system.io.abstractions.wrappers.21.0.22.nupkg.sha512"
+    },
+    "ThrottleDebounce/2.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-6kdd65+HCrSbO80ELfyQJMs/My8tbpqoxS6VDfhQSdTq8y2kLjxpfxnVEeh3Av1Q+XDOxMv/rBXYsgQR3iQswA==",
+      "path": "throttledebounce/2.0.1",
+      "hashPath": "throttledebounce.2.0.1.nupkg.sha512"
+    },
+    "TimeZoneConverter/7.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-sFbY65N/5GdsHx7nkdHFHUG+5Ar4W0w6Aks7Y2X+Q4NOTw6XyX2Il7jm+4tPkc//4mA3nG0RdxI8gKgoJitdLw==",
+      "path": "timezoneconverter/7.0.0",
+      "hashPath": "timezoneconverter.7.0.0.nupkg.sha512"
+    },
+    "WebhooksCore/0.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-eStFKpT7SQw42uhGw+ytGhsL0gOvKKM6O5G6H2+ZERJyqjo9725LhX2zWcJJBlDVEOkMBjbSSVXYEzMJQSqytg==",
+      "path": "webhookscore/0.0.1",
+      "hashPath": "webhookscore.0.0.1.nupkg.sha512"
+    },
+    "WebhooksCore.Shared/0.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-OdVHsApgzJdNBgnqS8dFCCTUrXOMdXnn4vO5QfSMiSlzj69gfUUa/68KrK3cPY/hQsCOCNV1/teTtiOJP2q7Uw==",
+      "path": "webhookscore.shared/0.0.1",
+      "hashPath": "webhookscore.shared.0.0.1.nupkg.sha512"
+    },
+    "YamlDotNet/16.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-SgMOdxbz8X65z8hraIs6hOEdnkH6hESTAIUa7viEngHOYaH+6q5XJmwr1+yb9vJpNQ19hCQY69xbFsLtXpobQA==",
+      "path": "yamldotnet/16.3.0",
+      "hashPath": "yamldotnet.16.3.0.nupkg.sha512"
+    },
+    "ZstdSharp.Port/0.8.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-19tNz33kn2EkyViFXuxfVn338UJaRmkwBphVqP2dVJIYQUQgFrgG5h061mxkRRg1Ax6r+6WOj1FxaFZ5qaWqqg==",
+      "path": "zstdsharp.port/0.8.1",
+      "hashPath": "zstdsharp.port.0.8.1.nupkg.sha512"
+    },
+    "ZXing.Net/0.16.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-7WaVMHklpT3Ye2ragqRIwlFRsb6kOk63BOGADV0fan3ulVfGLUYkDi5yNUsZS/7FVNkWbtHAlDLmu4WnHGfqvQ==",
+      "path": "zxing.net/0.16.9",
+      "hashPath": "zxing.net.0.16.9.nupkg.sha512"
+    },
+    "ElsaStudio/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

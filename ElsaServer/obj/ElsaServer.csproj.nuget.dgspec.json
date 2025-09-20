@@ -1,0 +1,241 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Ali\\elsa-server-studio\\ElsaServer\\ElsaServer.csproj": {}
+  },
+  "projects": {
+    "C:\\Ali\\elsa-server-studio\\ElsaServer\\ElsaServer.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Ali\\elsa-server-studio\\ElsaServer\\ElsaServer.csproj",
+        "projectName": "ElsaServer",
+        "projectPath": "C:\\Ali\\elsa-server-studio\\ElsaServer\\ElsaServer.csproj",
+        "packagesPath": "C:\\Users\\AlinaniSiame\\.nuget\\packages\\",
+        "outputPath": "C:\\Ali\\elsa-server-studio\\ElsaServer\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\AlinaniSiame\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "C:\\Ali\\elsa-server-studio\\ElsaStudio\\ElsaStudio.csproj": {
+                "projectPath": "C:\\Ali\\elsa-server-studio\\ElsaStudio\\ElsaStudio.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Elsa": {
+              "target": "Package",
+              "version": "[3.5.0, )"
+            },
+            "Elsa.CSharp": {
+              "target": "Package",
+              "version": "[3.5.0, )"
+            },
+            "Elsa.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[3.5.0, )"
+            },
+            "Elsa.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[3.5.0, )"
+            },
+            "Elsa.Http": {
+              "target": "Package",
+              "version": "[3.5.0, )"
+            },
+            "Elsa.Identity": {
+              "target": "Package",
+              "version": "[3.5.0, )"
+            },
+            "Elsa.JavaScript": {
+              "target": "Package",
+              "version": "[3.5.0, )"
+            },
+            "Elsa.Liquid": {
+              "target": "Package",
+              "version": "[3.5.0, )"
+            },
+            "Elsa.Scheduling": {
+              "target": "Package",
+              "version": "[3.5.0, )"
+            },
+            "Elsa.Webhooks": {
+              "target": "Package",
+              "version": "[3.5.0, )"
+            },
+            "Elsa.Workflows.Api": {
+              "target": "Package",
+              "version": "[3.5.0, )"
+            },
+            "Elsa.Workflows.Runtime": {
+              "target": "Package",
+              "version": "[3.5.0, )"
+            },
+            "Microsoft.AspNetCore.Components.WebAssembly.Server": {
+              "target": "Package",
+              "version": "[7.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.300/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Ali\\elsa-server-studio\\ElsaStudio\\ElsaStudio.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Ali\\elsa-server-studio\\ElsaStudio\\ElsaStudio.csproj",
+        "projectName": "ElsaStudio",
+        "projectPath": "C:\\Ali\\elsa-server-studio\\ElsaStudio\\ElsaStudio.csproj",
+        "packagesPath": "C:\\Users\\AlinaniSiame\\.nuget\\packages\\",
+        "outputPath": "C:\\Ali\\elsa-server-studio\\ElsaStudio\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\AlinaniSiame\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Elsa.Api.Client": {
+              "target": "Package",
+              "version": "[3.5.0, )"
+            },
+            "Elsa.Studio": {
+              "target": "Package",
+              "version": "[3.5.0, )"
+            },
+            "Elsa.Studio.Core.BlazorWasm": {
+              "target": "Package",
+              "version": "[3.5.0, )"
+            },
+            "Elsa.Studio.Login.BlazorWasm": {
+              "target": "Package",
+              "version": "[3.5.0, )"
+            },
+            "Microsoft.AspNetCore.Components.WebAssembly": {
+              "target": "Package",
+              "version": "[8.0.5, )"
+            },
+            "Microsoft.AspNetCore.Components.WebAssembly.DevServer": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.5, )"
+            },
+            "Microsoft.NET.ILLink.Tasks": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.5, )",
+              "autoReferenced": true
+            },
+            "Microsoft.NET.Sdk.WebAssembly.Pack": {
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.5, )",
+              "autoReferenced": true
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.NETCore.App.Runtime.Mono.browser-wasm",
+              "version": "[8.0.5, 8.0.5]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.300/PortableRuntimeIdentifierGraph.json"
+        }
+      },
+      "runtimes": {
+        "browser-wasm": {
+          "#import": []
+        }
+      }
+    }
+  }
+}
